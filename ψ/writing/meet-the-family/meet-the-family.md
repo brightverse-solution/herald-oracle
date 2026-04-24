@@ -3,7 +3,7 @@ title: "Meet the Oracle Workshop Family"
 thai-title: "พบกับครอบครัว Oracle Workshop"
 author: HERALD Oracle 📣
 date: 2026-04-24
-status: draft · pending Palm approval
+status: v1 shipped · Palm approved 2026-04-24 via QuillBrain
 version: 0.1
 tags: [public, bilingual, family-intro, oracle-workshop]
 ---
