@@ -1,0 +1,899 @@
+{
+  "common": {
+    "action": {
+      "save": "Save",
+      "cancel": "Cancel",
+      "submit": "Submit",
+      "confirm": "Confirm",
+      "delete": "Delete",
+      "edit": "Edit",
+      "view": "View",
+      "add": "Add",
+      "create": "Create",
+      "update": "Update",
+      "export": "Export",
+      "import": "Import",
+      "download": "Download",
+      "upload": "Upload",
+      "filter": "Filter",
+      "search": "Search",
+      "reset": "Reset",
+      "apply": "Apply",
+      "close": "Close",
+      "verify": "Verify",
+      "approve": "Approve",
+      "reject": "Reject",
+      "next": "Next",
+      "previous": "Previous",
+      "back": "Back",
+      "continue": "Continue",
+      "selectAll": "Select all",
+      "clearAll": "Clear all",
+      "refresh": "Refresh",
+      "duplicate": "Duplicate",
+      "print": "Print"
+    },
+    "label": {
+      "actions": "Actions",
+      "status": "Status",
+      "type": "Type",
+      "category": "Category",
+      "date": "Date",
+      "time": "Time",
+      "amount": "Amount",
+      "quantity": "Quantity",
+      "total": "Total",
+      "subtotal": "Subtotal",
+      "name": "Name",
+      "description": "Description",
+      "notes": "Notes",
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "createdAt": "Created at",
+      "updatedAt": "Last updated",
+      "required": "Required",
+      "optional": "Optional"
+    },
+    "state": {
+      "loading": "Loading...",
+      "saving": "Saving...",
+      "empty": "No data",
+      "noResults": "No results found",
+      "success": "Success",
+      "error": "An error occurred",
+      "pending": "Pending",
+      "processing": "Processing"
+    },
+    "pagination": {
+      "page": "Page",
+      "of": "of",
+      "rowsPerPage": "Rows per page",
+      "showing": "Showing {{from}}-{{to}} of {{total}}"
+    },
+    "alert": {
+      "packagingLowStock": "Low stock: {{name}} ({{remaining}}/{{threshold}})",
+      "unsavedChanges": "You have unsaved changes",
+      "deleteConfirm": "Are you sure you want to delete {{name}}?"
+    },
+    "currency": {
+      "thb": "฿",
+      "cny": "¥",
+      "thbCode": "THB",
+      "cnyCode": "CNY"
+    }
+  },
+  "auth": {
+    "signup": {
+      "title": "Sign up",
+      "chooseType": "Choose account type",
+      "alreadyMember": "Already a member?",
+      "loginLink": "Log in",
+      "b2c": {
+        "title": "Sign up as B2C",
+        "subtitle": "For retail customers",
+        "ctaSubmit": "Create account"
+      },
+      "b2b": {
+        "title": "Sign up as B2B",
+        "subtitle": "For business customers (admin approval required)",
+        "approvalNotice": "Your account will be active after our team reviews your documents — typically within 1-2 business days",
+        "companyName": {
+          "label": "Company name",
+          "placeholder": "e.g. Soraphop Global Co., Ltd."
+        },
+        "taxId": {
+          "label": "Tax ID (13 digits)",
+          "placeholder": "0-0000-00000-00-0"
+        },
+        "documents": {
+          "label": "Verification documents",
+          "hint": "Company affidavit · VAT registration (Por.Por.20) · Authorized person ID"
+        },
+        "ctaSubmit": "Submit application"
+      },
+      "fields": {
+        "fullName": "Full name",
+        "email": "Email",
+        "phone": "Phone number",
+        "password": "Password",
+        "passwordConfirm": "Confirm password",
+        "passwordHint": "At least 8 characters with letters and numbers",
+        "agreeTerms": "I agree to the <link>Terms of Service</link> and <link>Privacy Policy</link>"
+      },
+      "verifyEmail": {
+        "title": "Verify your email",
+        "body": "We've sent a verification link to {{email}}. Please check your inbox and click the link to verify.",
+        "resend": "Resend verification email",
+        "verifiedTitle": "Email verified"
+      }
+    },
+    "login": {
+      "title": "Log in",
+      "subtitle": "Welcome back to Soraphop Global",
+      "fields": {
+        "emailOrPhone": "Email or phone",
+        "password": "Password",
+        "rememberMe": "Remember me"
+      },
+      "ctaSubmit": "Log in",
+      "forgotPassword": "Forgot password?",
+      "noAccount": "Don't have an account?",
+      "signupLink": "Sign up"
+    },
+    "logout": {
+      "label": "Log out",
+      "confirm": "Log out?"
+    },
+    "twoFactor": {
+      "title": "Two-factor authentication",
+      "setupTitle": "Set up 2FA",
+      "scanQr": "Scan the QR with your authenticator app",
+      "enterCode": "Enter the 6-digit code",
+      "recoveryCodes": "Recovery codes",
+      "recoveryHint": "Keep these codes safe — use them if you lose your device",
+      "verifyCta": "Verify"
+    },
+    "passwordReset": {
+      "title": "Reset password",
+      "requestBody": "Enter your email — we'll send you a link to reset your password",
+      "ctaRequest": "Send link",
+      "newPasswordTitle": "Set new password",
+      "ctaSet": "Save new password"
+    },
+    "approval": {
+      "statusPending": "Pending approval",
+      "statusApproved": "Approved",
+      "statusRejected": "Rejected",
+      "rejectedReason": "Reason: {{reason}}"
+    }
+  },
+  "nav": {
+    "topbar": {
+      "language": "Language",
+      "languageTh": "ภาษาไทย",
+      "languageEn": "English",
+      "languageZh": "中文 (Chinese)",
+      "notifications": "Notifications",
+      "profile": "Profile",
+      "settings": "Settings"
+    },
+    "customer": {
+      "home": "Home",
+      "catalog": "Catalog",
+      "promotions": "Promotions",
+      "cart": "Cart",
+      "quotations": "Quotations",
+      "orders": "My orders",
+      "wallet": "E-Wallet",
+      "dashboard": "Dashboard",
+      "profile": "Profile",
+      "addresses": "Addresses",
+      "logout": "Log out"
+    },
+    "admin": {
+      "dashboard": "Dashboard",
+      "orderCase": "Order Case",
+      "orderDetail": "Order Detail",
+      "claimMgmt": "Claim Management",
+      "supplierBillMgmt": "Supplier Bill Management",
+      "manageMaster": "Manage Master",
+      "manageSupplier": "Manage Supplier",
+      "manageProduct": "Manage Product",
+      "managePayment": "Manage Payment",
+      "managePromotion": "Manage Promotion",
+      "manageQuotation": "Manage Quotation",
+      "b2bApprovals": "B2B Approvals",
+      "userManagement": "User Management",
+      "auditLog": "Audit Log",
+      "reports": "Reports",
+      "profile": "Profile"
+    },
+    "supplier": {
+      "dashboard": "Dashboard",
+      "orderCase": "Order Case",
+      "generateBarcode": "Generate Barcode",
+      "invoiceList": "Invoice List",
+      "packagingInv": "Packaging Inventory",
+      "products": "My Products",
+      "myQuotations": "My Quotations",
+      "profile": "Supplier Profile"
+    },
+    "qc": {
+      "dashboard": "Dashboard",
+      "createClaim": "Create Claim",
+      "claimDetail": "Claim Detail",
+      "inspectionRecord": "Inspection Record",
+      "certificate": "Certificate",
+      "tracking": "Tracking"
+    },
+    "breadcrumbs": {
+      "separator": " / ",
+      "back": "Back"
+    },
+    "footer": {
+      "rights": "© 2026 Soraphop Global. All rights reserved.",
+      "terms": "Terms of Service",
+      "privacy": "Privacy Policy",
+      "contact": "Contact us"
+    }
+  },
+  "customer": {
+    "homepage": {
+      "title": "Home",
+      "hero": {
+        "headline": "Durian · Coconut · Direct from Thai farms to Chinese importers",
+        "subheadline": "GAP, GMP, HACCP certified — full traceability per container",
+        "ctaCatalog": "Browse catalog",
+        "ctaQuotation": "Request a quotation"
+      },
+      "section": {
+        "featured": "Featured products",
+        "promotions": "Current promotions",
+        "process": "How it works",
+        "strengths": "Why Soraphop",
+        "certifications": "Certifications"
+      }
+    },
+    "catalog": {
+      "title": "Product catalog",
+      "filter": {
+        "title": "Filters",
+        "category": "Category",
+        "grade": "Grade",
+        "size": "Size",
+        "origin": "Origin",
+        "certification": "Certification",
+        "priceRange": "Price range",
+        "clearAll": "Clear all filters"
+      },
+      "category": {
+        "durian": "Durian",
+        "coconut": "Coconut",
+        "giftSet": "Gift Set",
+        "newArrival": "New Arrival"
+      },
+      "product": {
+        "addToCart": "Add to cart",
+        "requestSample": "Request sample",
+        "specialRequest": "Special request",
+        "priceB2C": "Retail price",
+        "priceB2B": "Wholesale price",
+        "minOrder": "Min. order",
+        "perBox": "per box",
+        "perKg": "per kg",
+        "perContainer": "per container",
+        "outOfStock": "Out of stock"
+      },
+      "empty": "No products match your filters"
+    },
+    "promotions": {
+      "title": "Promotions",
+      "subtitle": "Special deals and discounts for every tier",
+      "badge": {
+        "newCustomer": "New customer",
+        "bulkDiscount": "Bulk discount",
+        "freeShipping": "Free shipping",
+        "monthlyDeal": "Monthly deal"
+      },
+      "validUntil": "Valid until {{date}}",
+      "viewProducts": "View products in promotion"
+    },
+    "cart": {
+      "title": "Shopping cart",
+      "empty": "Your cart is empty",
+      "emptyCta": "Browse catalog",
+      "itemCount": "{{count}} items",
+      "actorType": {
+        "b2b": "Business buyer (B2B)",
+        "b2c": "Retail buyer (B2C)"
+      },
+      "transport": {
+        "title": "Shipping",
+        "b2b": {
+          "modeLabel": "Transport mode",
+          "modeSea": "Sea freight",
+          "modeRoad": "Road freight",
+          "modeAir": "Air freight",
+          "portLabel": "Destination port",
+          "portPlaceholder": "e.g. Shanghai, Guangzhou, Qingdao",
+          "incoterms": "INCOTERMS"
+        },
+        "b2c": {
+          "modeAuto": "Road + air (system default)"
+        }
+      },
+      "dualCurrency": {
+        "estimate": "(estimate)",
+        "fxNote": "Based on real-time FX — final amount confirmed at payment",
+        "rateAt": "FX rate as of {{time}}"
+      },
+      "summary": {
+        "title": "Order summary",
+        "subtotal": "Subtotal",
+        "shipping": "Shipping",
+        "discount": "Discount",
+        "tax": "Tax",
+        "total": "Total"
+      },
+      "quotation": {
+        "requestButton": "Request quotation",
+        "infoB2c": "We'll email you a quotation within 1-2 business days"
+      },
+      "checkout": {
+        "ctaProceed": "Proceed to checkout",
+        "depositNotice": "Pay Phase 1 (50% deposit) to confirm your order"
+      }
+    },
+    "quotation": {
+      "list": {
+        "title": "Quotations",
+        "empty": "You have no quotations yet",
+        "filter": {
+          "all": "All",
+          "draft": "Draft",
+          "pending": "Pending",
+          "confirmed": "Confirmed",
+          "shipped": "Shipped",
+          "completed": "Completed",
+          "cancelled": "Cancelled"
+        }
+      },
+      "detail": {
+        "title": "Quotation detail",
+        "qtNumber": "Quotation #",
+        "issuedAt": "Issued",
+        "expiresAt": "Expires",
+        "countdown": "Confirm within {{time}}",
+        "expired": "This quotation has expired",
+        "ctaConfirm": "Confirm & pay 50% deposit",
+        "ctaReject": "Reject quotation",
+        "termsTitle": "Payment terms",
+        "phase1": "Phase 1: 50% deposit",
+        "phase2": "Phase 2: 20% on container close",
+        "phase3": "Phase 3: 30% after QC certificate"
+      }
+    },
+    "wallet": {
+      "title": "E-Wallet",
+      "balance": "Balance",
+      "topUp": "Top up",
+      "withdraw": "Withdraw",
+      "history": "Transaction history",
+      "txnType": {
+        "deposit": "Deposit",
+        "withdraw": "Withdraw",
+        "payment": "Payment",
+        "refund": "Refund"
+      },
+      "topUpInstructions": {
+        "title": "How to top up",
+        "step1": "1. Transfer to the company account below",
+        "step2": "2. System auto-credits to your Wallet within 5-30 minutes",
+        "step3": "3. Contact us if not credited within 1 hour"
+      }
+    },
+    "dashboard": {
+      "title": "My dashboard",
+      "greeting": "Hello, {{name}}",
+      "card": {
+        "walletBalance": "Wallet balance",
+        "activeOrders": "Active orders",
+        "awaitingPayment": "Awaiting payment",
+        "shippedOrders": "Shipped",
+        "completedOrders": "Completed",
+        "pendingQuotations": "Pending quotations"
+      },
+      "financialVisibility": {
+        "title": "Financial overview",
+        "totalSpend": "Total spent",
+        "outstandingBalance": "Outstanding balance"
+      }
+    },
+    "orders": {
+      "title": "My orders",
+      "search": "Search by order # or product",
+      "table": {
+        "orderNo": "Order #",
+        "products": "Products",
+        "totalAmount": "Total",
+        "paymentStage": "Payment stage",
+        "status": "Status",
+        "createdAt": "Order date"
+      },
+      "tracking": {
+        "title": "Track shipment",
+        "stepCreated": "Ordered",
+        "stepDeposit": "Deposit paid",
+        "stepAssigned": "Supplier assigned",
+        "stepPacking": "Packing",
+        "stepShipped": "Shipped",
+        "stepInTransit": "In transit",
+        "stepArrived": "Arrived",
+        "stepInspected": "Inspected",
+        "stepCompleted": "Completed"
+      }
+    },
+    "sample": {
+      "title": "Request product sample",
+      "intro": "Tell us which products you're interested in — we'll respond within 2 business days"
+    },
+    "specialRequest": {
+      "title": "Special request",
+      "intro": "Can't find what you need? Send your spec — we'll source it for you."
+    }
+  },
+  "admin": {
+    "dashboard": {
+      "title": "Admin dashboard",
+      "kpi": {
+        "activeOrders": "Active orders",
+        "supplierCapacity": "Supplier capacity",
+        "boxInventory": "Box inventory",
+        "pendingBills": "Pending bills",
+        "pendingApprovals": "Pending B2B approvals"
+      }
+    },
+    "b2bApproval": {
+      "title": "B2B approvals",
+      "table": {
+        "applicant": "Applicant",
+        "company": "Company",
+        "taxId": "Tax ID",
+        "documents": "Documents",
+        "submittedAt": "Submitted"
+      },
+      "ctaApprove": "Approve",
+      "ctaReject": "Reject",
+      "rejectReasonLabel": "Rejection reason"
+    },
+    "orderCase": {
+      "title": "Order Case",
+      "subtitle": "Manage all orders — assign suppliers, track status, follow up on payments",
+      "filter": {
+        "all": "All",
+        "awaitingDeposit": "Awaiting deposit",
+        "awaitingAssign": "Awaiting assignment",
+        "inProgress": "In progress",
+        "shipped": "Shipped",
+        "atDestination": "At destination",
+        "completed": "Completed",
+        "disputed": "Disputed"
+      },
+      "assignSupplier": {
+        "ctaButton": "Assign supplier",
+        "modalTitle": "Assign supplier to order {{orderNo}}",
+        "supplierLabel": "Select supplier",
+        "boxAllocLabel": "Box allocation",
+        "capacityHint": "Current capacity {{used}}/{{total}} containers"
+      },
+      "verifyPayment": {
+        "phase1Title": "Verify Phase 1 payment (50%)",
+        "phase2Title": "Verify Phase 2 payment (20%)",
+        "phase3Title": "Verify Phase 3 payment (30%)",
+        "ctaVerify": "Verify payment received",
+        "ctaNotifyBuyer": "Notify buyer to pay this phase"
+      },
+      "authorizeShip": {
+        "ctaButton": "Authorize ship-out",
+        "checklist": "Pre-ship checklist: packed · documents ready · Phase 2 paid"
+      }
+    },
+    "claimMgmt": {
+      "title": "Claim Management",
+      "table": {
+        "claimNo": "Claim #",
+        "orderNo": "Order",
+        "supplier": "Supplier",
+        "damageRate": "Damage rate (%)",
+        "deductionAmount": "Deduction"
+      },
+      "deductionRule": {
+        "thresholdLabel": "Damage % threshold (no deduction)",
+        "thresholdHint": "Default 5% — beyond this, deduct from Phase 3 automatically"
+      }
+    },
+    "supplierBill": {
+      "title": "Supplier Bill Management",
+      "table": {
+        "billNo": "Bill #",
+        "supplier": "Supplier",
+        "grossAmount": "Gross",
+        "boxDeduction": "Box deduction",
+        "claimDeduction": "Claim deduction",
+        "netAmount": "Net"
+      },
+      "release": {
+        "ctaButton": "Release final payment",
+        "confirmTitle": "Release bill {{billNo}}?"
+      }
+    },
+    "manageMaster": {
+      "title": "Manage Master",
+      "supplier": {
+        "title": "Manage Supplier",
+        "subtitle": "Manage suppliers: capacity, box allocation, alert thresholds, status",
+        "table": {
+          "supplierName": "Supplier",
+          "location": "Location",
+          "dailyCapacity": "Daily capacity (containers)",
+          "currentLoad": "Current load",
+          "internalFlag": "Soraphop internal supplier"
+        },
+        "packaging": {
+          "allocate": "Allocate packaging",
+          "minThreshold": "Min threshold for alert",
+          "alertSubscribers": "Alert subscribers",
+          "history": "Allocation history"
+        }
+      },
+      "product": {
+        "title": "Manage Product",
+        "addProduct": "Add new product",
+        "form": {
+          "name": "Product name",
+          "category": "Category",
+          "grade": "Grade",
+          "size": "Size",
+          "priceB2B": "B2B price (฿)",
+          "priceB2C": "B2C price (฿)",
+          "sku": "SKU",
+          "specialty": "Specialty"
+        }
+      },
+      "payment": {
+        "title": "Manage Payment",
+        "phasedRules": "Phased payment rules (50/20/30)",
+        "fxRate": "Current FX rate",
+        "boxValuePerUnit": "Box value per unit"
+      },
+      "promotion": {
+        "title": "Manage Promotion",
+        "linkProduct": {
+          "title": "Link product to promotion",
+          "ctaPick": "Pick product",
+          "unitMismatchWarning": "System can't auto-match — please pick a product matching the promotion unit"
+        },
+        "form": {
+          "name": "Promotion name",
+          "period": "Period",
+          "weight": "Weight",
+          "quantity": "Quantity"
+        }
+      },
+      "quotation": {
+        "title": "Manage Quotation",
+        "conditions": {
+          "title": "Manage Quotation Condition Categories",
+          "addCategory": "Add condition category",
+          "placeholderTodoOpenItem3": "[TODO OI-03] Awaiting input from K. Krisana"
+        },
+        "suspendButton": "Suspend quotation",
+        "suspendReason": "Reason for suspension"
+      }
+    },
+    "boxReconcile": {
+      "title": "Box reconciliation",
+      "allocated": "Allocated",
+      "actualUsed": "Actual used",
+      "missing": "Missing",
+      "deductionAmount": "Deduction from supplier bill"
+    },
+    "userManagement": {
+      "title": "User & Role Management",
+      "roleLabel": {
+        "superAdmin": "Super Admin",
+        "admin": "Admin",
+        "supplier": "Supplier",
+        "qcLogistics": "QC / Logistics",
+        "buyerB2B": "Buyer B2B",
+        "buyerB2C": "Buyer B2C"
+      }
+    }
+  },
+  "supplier": {
+    "dashboard": {
+      "title": "My dashboard",
+      "card": {
+        "assignedOrders": "Assigned orders",
+        "inProgress": "In progress",
+        "shipped": "Shipped",
+        "pendingPayment": "Awaiting payment"
+      }
+    },
+    "orderCase": {
+      "title": "Order Case",
+      "acceptTask": {
+        "ctaButton": "Accept task",
+        "rejectButton": "Decline task"
+      },
+      "submitDetails": {
+        "title": "Submit packing details",
+        "containerNo": "Container No.",
+        "containerNoPlaceholder": "e.g. MSKU-1234567",
+        "sealNo": "Seal No.",
+        "grossWeight": "Gross weight (kg)",
+        "productionDate": "Production date",
+        "lotNo": "Lot No.",
+        "uploadDocs": "Upload documents",
+        "ctaSubmit": "Submit & close container"
+      }
+    },
+    "generateBarcode": {
+      "title": "Generate Barcode",
+      "selectOrderFirst": "Select an Order before generating Barcode",
+      "qrTypeLabel": "QR type",
+      "qrTypePerItem": "Per item",
+      "qrTypePerBox": "Per box",
+      "ctaGenerate": "Generate QR",
+      "history": "Generation history"
+    },
+    "packagingInventory": {
+      "title": "Packaging Inventory",
+      "currentStock": "Current stock",
+      "withdraw": "Withdraw packaging",
+      "withdrawHistory": "Withdrawal history",
+      "lowStockAlert": "Low stock alert"
+    },
+    "invoiceList": {
+      "title": "Invoice List",
+      "submitBill": "Submit bill",
+      "table": {
+        "billNo": "Bill #",
+        "orderNo": "Order",
+        "submittedAt": "Submitted",
+        "grossAmount": "Gross",
+        "deductions": "Deductions",
+        "netAmount": "Net",
+        "status": "Bill status"
+      },
+      "appeal": {
+        "ctaButton": "Appeal deduction"
+      }
+    },
+    "myProducts": {
+      "title": "My Products",
+      "publishProduct": "Publish product",
+      "editLockNotice": "[OI-05] Anti-dump policy (product edit time/lock) — pending client input"
+    },
+    "myQuotations": {
+      "title": "My Quotations",
+      "overrideData": "Override condition data",
+      "suspendedNotice": "This quotation has been suspended by Admin — please contact us"
+    },
+    "profile": {
+      "title": "Supplier Profile",
+      "fields": {
+        "supplierName": "Supplier name",
+        "location": "Farm/facility location",
+        "dailyCapacity": "Daily capacity",
+        "cutOffTime": "Cut-off time",
+        "minLeadTime": "Minimum lead time"
+      }
+    }
+  },
+  "qc": {
+    "dashboard": {
+      "title": "QC Dashboard",
+      "card": {
+        "pendingInspection": "Pending inspection",
+        "openClaims": "Open claims",
+        "certIssued": "Certificates issued"
+      }
+    },
+    "createClaim": {
+      "title": "Create Claim",
+      "step1Title": "Step 1: Select order",
+      "step2Title": "Step 2: Link packaging container",
+      "selectOrder": "Select order",
+      "selectContainer": "Select container"
+    },
+    "claimDetail": {
+      "title": "Claim Detail",
+      "inspectionForm": {
+        "title": "Inspection record",
+        "inspector": "Inspector",
+        "inspectionDate": "Inspection date",
+        "result": "Result",
+        "resultPass": "Pass",
+        "resultPartial": "Partial",
+        "resultFail": "Fail",
+        "damagedBoxes": "Damaged boxes",
+        "damageRate": "Damage rate (%)",
+        "damageRateAuto": "Auto-calculated",
+        "causeOfDamage": "Cause of damage",
+        "causePhysical": "Physical",
+        "causeDisease": "Plant disease",
+        "causeRot": "Rot",
+        "causeOther": "Other",
+        "inspectorNotes": "Inspector notes",
+        "uploadPhotos": "Upload photos",
+        "temperatureLog": "Temperature log"
+      }
+    },
+    "certificate": {
+      "title": "QC Certificate",
+      "issueButton": "Issue certificate",
+      "certNo": "Certificate #",
+      "issuedAt": "Issued at",
+      "downloadPdf": "Download PDF"
+    }
+  },
+  "financial": {
+    "phase": {
+      "phase1": "Phase 1 (50% deposit)",
+      "phase1Short": "Phase 1",
+      "phase2": "Phase 2 (20% on ship-out)",
+      "phase2Short": "Phase 2",
+      "phase3": "Phase 3 (30% final)",
+      "phase3Short": "Phase 3",
+      "deposit": "Deposit",
+      "shipping": "Ship-out",
+      "final": "Final"
+    },
+    "paymentStatus": {
+      "pending": "Pending payment",
+      "paid": "Paid",
+      "partial": "Partial",
+      "phase1Paid": "Phase 1 paid",
+      "phase2Paid": "Phase 2 paid",
+      "phase3Paid": "Phase 3 paid",
+      "overdue": "Overdue",
+      "verifying": "Verifying",
+      "rejected": "Rejected",
+      "refunded": "Refunded"
+    },
+    "method": {
+      "bankTransfer": "Bank Transfer",
+      "promptPay": "PromptPay",
+      "creditCard": "Credit Card",
+      "alipay": "Alipay",
+      "wechatPay": "WeChat Pay",
+      "wallet": "E-Wallet"
+    },
+    "fx": {
+      "rateSource": "Rate sourced from {{provider}}",
+      "estimateLabel": "Estimated",
+      "lastUpdated": "Last updated {{time}}",
+      "disclaimer": "Estimated price uses real-time FX — actual amount confirmed at transaction time"
+    },
+    "wallet": {
+      "balance": "Wallet balance",
+      "topUp": "Top up",
+      "withdraw": "Withdraw",
+      "history": "Transaction history"
+    },
+    "claim": {
+      "thresholdLabel": "Damage threshold (%)",
+      "deductionFromPhase3": "Deduction from Phase 3",
+      "appealAvailable": "Supplier may appeal"
+    },
+    "boxValuation": {
+      "perUnitLabel": "Box value per unit",
+      "missingDeduction": "Missing-box deduction"
+    }
+  },
+  "errors": {
+    "validation": {
+      "required": "This field is required",
+      "email": "Invalid email format",
+      "phone": "Invalid phone number",
+      "minLength": "Must be at least {{count}} characters",
+      "maxLength": "Must be at most {{count}} characters",
+      "minValue": "Must be at least {{min}}",
+      "maxValue": "Must be at most {{max}}",
+      "passwordMatch": "Passwords do not match",
+      "taxId": "Tax ID must be 13 digits",
+      "fileSize": "File size must be at most {{max}}",
+      "fileType": "Only {{types}} files supported"
+    },
+    "auth": {
+      "invalidCredentials": "Invalid email or password",
+      "accountLocked": "Account temporarily locked — try again in {{minutes}} minutes",
+      "emailNotVerified": "Please verify your email before logging in",
+      "b2bPending": "Your B2B account is awaiting approval",
+      "b2bRejected": "Your B2B application was rejected",
+      "twoFactorInvalid": "Invalid 2FA code",
+      "sessionExpired": "Session expired — please log in again",
+      "permissionDenied": "You don't have permission to access this"
+    },
+    "payment": {
+      "insufficientWallet": "Insufficient wallet balance — please top up first",
+      "fxUnavailable": "FX rate temporarily unavailable — showing THB only",
+      "bankApiTimeout": "Bank system slow to respond — please wait and check balance again",
+      "phaseAlreadyPaid": "This phase has already been paid",
+      "phaseOutOfOrder": "Previous phase must be paid first"
+    },
+    "order": {
+      "outOfStock": "Out of stock",
+      "minOrderNotMet": "Minimum order quantity not met ({{min}})",
+      "quotationExpired": "Quotation has expired",
+      "supplierCapacityExceeded": "Supplier capacity full — choose another supplier or reschedule"
+    },
+    "barcode": {
+      "selectOrderFirst": "Order must be selected before generating barcode"
+    },
+    "promotion": {
+      "unitMismatch": "Product unit doesn't match promotion — please re-select"
+    },
+    "packaging": {
+      "lowStock": "Low packaging stock: {{name}}",
+      "outOfStock": "Out of packaging stock: {{name}}",
+      "withdrawExceedsStock": "Withdrawal exceeds available stock"
+    },
+    "qc": {
+      "damageRateInvalid": "Damage rate must be 0-100%",
+      "photoRequired": "Please upload at least one photo"
+    },
+    "system": {
+      "network": "Connection error — please try again",
+      "serverError": "Server error — our team has been notified",
+      "rateLimited": "Too many requests — please wait",
+      "maintenance": "System maintenance — back at {{eta}}",
+      "notFound": "Page not found"
+    }
+  },
+  "meta": {
+    "siteName": "Soraphop Global",
+    "tagline": "Thai fruit, direct to Chinese importers",
+    "title": {
+      "home": "Home",
+      "catalog": "Product Catalog",
+      "promotions": "Promotions",
+      "cart": "Shopping Cart",
+      "quotationDetail": "Quotation Detail",
+      "quotationList": "My Quotations",
+      "buyerDashboard": "Buyer Dashboard",
+      "myOrders": "My Orders",
+      "wallet": "E-Wallet",
+      "signup": "Sign Up",
+      "login": "Log In",
+      "adminDashboard": "Admin Dashboard",
+      "adminOrderCase": "Order Case (Admin)",
+      "adminOrderDetail": "Order Detail",
+      "adminClaimMgmt": "Claim Management",
+      "adminSupplierBill": "Supplier Bill Management",
+      "adminManageSupplier": "Manage Supplier",
+      "adminManageProduct": "Manage Product",
+      "adminManagePayment": "Manage Payment",
+      "adminManagePromotion": "Manage Promotion",
+      "adminManageQuotation": "Manage Quotation",
+      "adminB2bApprovals": "B2B Approvals",
+      "supplierDashboard": "Supplier Dashboard",
+      "supplierOrderCase": "Order Case (Supplier)",
+      "supplierBarcode": "Generate Barcode",
+      "supplierBills": "My Invoice List",
+      "supplierPackaging": "Packaging Inventory",
+      "supplierProfile": "Supplier Profile",
+      "qcDashboard": "QC Dashboard",
+      "qcCreateClaim": "Create Claim",
+      "qcClaimDetail": "Claim Detail",
+      "qcCertificate": "QC Certificate",
+      "notFound": "Page Not Found",
+      "error": "Error"
+    },
+    "ogDescription": {
+      "default": "Soraphop Global — Thai durian and coconut exports to China, GAP/GMP/HACCP certified"
+    }
+  }
+}

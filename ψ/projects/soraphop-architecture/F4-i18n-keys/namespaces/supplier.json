@@ -1,0 +1,112 @@
+{
+  "$schema": "../_schema.md#namespace",
+  "$namespace": "supplier",
+  "$description": "Supplier (ล้ง) portal — Dashboard, Order Case, Generate Barcode, Invoice List, Packaging Inventory, Profile.",
+  "$ownership": "PRISM (UI) + HERALD (copy)",
+  "$plugin": "supplier-portal-plugin",
+  "$ucs": ["UC-S01","UC-S02","UC-S03","UC-S04","UC-S05","UC-S06","UC-S07","UC-S08","UC-S09","UC-S10","UC-S11","UC-S12"],
+
+  "dashboard": {
+    "$page": "S01 supplier-dashboard",
+    "title":             { "th": "แดชบอร์ดของฉัน", "en": "My dashboard",   "zh": "[TODO_ZH]" },
+    "card": {
+      "assignedOrders":  { "th": "ออเดอร์ที่ได้รับ",  "en": "Assigned orders", "zh": "[TODO_ZH]" },
+      "inProgress":      { "th": "กำลังดำเนินการ",   "en": "In progress",    "zh": "[TODO_ZH]" },
+      "shipped":         { "th": "ส่งออกแล้ว",      "en": "Shipped",        "zh": "[TODO_ZH]" },
+      "pendingPayment":  { "th": "รอรับเงิน",       "en": "Awaiting payment", "zh": "[TODO_ZH]" }
+    }
+  },
+
+  "orderCase": {
+    "$pages": "S02 supplier-order-detail + S03 supplier-submit-detail",
+    "title":             { "th": "Order Case",      "en": "Order Case",     "zh": "[TODO_ZH]" },
+    "acceptTask": {
+      "$context": "UC-S02 — accept task",
+      "ctaButton":       { "th": "รับงาน",         "en": "Accept task",    "zh": "[TODO_ZH]" },
+      "rejectButton":    { "th": "ปฏิเสธงาน",      "en": "Decline task",   "zh": "[TODO_ZH]" }
+    },
+    "submitDetails": {
+      "$context": "UC-S05 — close container, submit shipment details",
+      "title":           { "th": "ส่งข้อมูลการบรรจุ", "en": "Submit packing details", "zh": "[TODO_ZH]" },
+      "containerNo":     { "th": "หมายเลขตู้",     "en": "Container No.",  "zh": "[TODO_ZH]" },
+      "containerNoPlaceholder": { "th": "เช่น MSKU-1234567", "en": "e.g. MSKU-1234567", "zh": "[TODO_ZH]" },
+      "sealNo":          { "th": "หมายเลขซีล",    "en": "Seal No.",       "zh": "[TODO_ZH]" },
+      "grossWeight":     { "th": "น้ำหนักรวม (กก.)","en": "Gross weight (kg)", "zh": "[TODO_ZH]" },
+      "productionDate":  { "th": "วันผลิต",         "en": "Production date", "zh": "[TODO_ZH]" },
+      "lotNo":           { "th": "หมายเลข Lot",   "en": "Lot No.",        "zh": "[TODO_ZH]" },
+      "uploadDocs":      { "th": "อัปโหลดเอกสาร", "en": "Upload documents", "zh": "[TODO_ZH]" },
+      "ctaSubmit":       { "th": "ส่งและปิดตู้",    "en": "Submit & close container", "zh": "[TODO_ZH]" }
+    }
+  },
+
+  "generateBarcode": {
+    "$page": "Q05 / supplier-side barcode generation (UC-S04)",
+    "$context": "Meeting #1 Δ6 — Barcode FK to Order; selectOrderFirst gating",
+    "title":             { "th": "สร้าง Barcode",    "en": "Generate Barcode", "zh": "[TODO_ZH]" },
+    "selectOrderFirst":  { "th": "เลือก Order ก่อน Generate Barcode", "en": "Select an Order before generating Barcode", "zh": "[TODO_ZH]" },
+    "qrTypeLabel":       { "th": "ประเภท QR",       "en": "QR type",        "zh": "[TODO_ZH]" },
+    "qrTypePerItem":     { "th": "ต่อชิ้น",          "en": "Per item",       "zh": "[TODO_ZH]" },
+    "qrTypePerBox":      { "th": "ต่อกล่อง",        "en": "Per box",        "zh": "[TODO_ZH]" },
+    "ctaGenerate":       { "th": "สร้าง QR",         "en": "Generate QR",    "zh": "[TODO_ZH]" },
+    "history":           { "th": "ประวัติการสร้าง",   "en": "Generation history", "zh": "[TODO_ZH]" }
+  },
+
+  "packagingInventory": {
+    "$page": "Supplier-side packaging menu",
+    "$context": "Meeting #1 Δ7 — Supplier withdraws via this menu",
+    "title":             { "th": "คลังบรรจุภัณฑ์",   "en": "Packaging Inventory", "zh": "[TODO_ZH]" },
+    "currentStock":      { "th": "สต็อกปัจจุบัน",     "en": "Current stock",  "zh": "[TODO_ZH]" },
+    "withdraw":          { "th": "เบิกบรรจุภัณฑ์",   "en": "Withdraw packaging", "zh": "[TODO_ZH]" },
+    "withdrawHistory":   { "th": "ประวัติการเบิก",   "en": "Withdrawal history", "zh": "[TODO_ZH]" },
+    "lowStockAlert":     { "th": "แจ้งเตือนใกล้หมด", "en": "Low stock alert", "zh": "[TODO_ZH]" }
+  },
+
+  "invoiceList": {
+    "$pages": "S04 supplier-bills (UC-S07)",
+    "title":             { "th": "รายการบิล",       "en": "Invoice List",   "zh": "[TODO_ZH]" },
+    "submitBill":        { "th": "ส่งบิล",          "en": "Submit bill",    "zh": "[TODO_ZH]" },
+    "table": {
+      "billNo":          { "th": "เลขที่บิล",        "en": "Bill #",         "zh": "[TODO_ZH]" },
+      "orderNo":         { "th": "ออเดอร์",         "en": "Order",          "zh": "[TODO_ZH]" },
+      "submittedAt":     { "th": "วันที่ส่ง",        "en": "Submitted",      "zh": "[TODO_ZH]" },
+      "grossAmount":     { "th": "ยอดรวม",         "en": "Gross",          "zh": "[TODO_ZH]" },
+      "deductions":      { "th": "หักค่าใช้จ่าย",    "en": "Deductions",     "zh": "[TODO_ZH]" },
+      "netAmount":       { "th": "ยอดสุทธิ",        "en": "Net",            "zh": "[TODO_ZH]" },
+      "status":          { "th": "สถานะบิล",        "en": "Bill status",    "zh": "[TODO_ZH]" }
+    },
+    "appeal": {
+      "$context": "Supplier appeal on claim deduction",
+      "ctaButton":       { "th": "ยื่นอุทธรณ์",      "en": "Appeal deduction", "zh": "[TODO_ZH]" }
+    }
+  },
+
+  "myProducts": {
+    "$context": "Meeting #1 Δ9 — supplier publishes own products; OI-05 anti-dump policy DEFERRED",
+    "title":             { "th": "สินค้าของฉัน",     "en": "My Products",    "zh": "[TODO_ZH]" },
+    "publishProduct":    { "th": "เผยแพร่สินค้า",   "en": "Publish product", "zh": "[TODO_ZH]" },
+    "editLockNotice": {
+      "th": "[OI-05] นโยบายระยะเวลาแก้ไขสินค้ายังรอข้อมูลเพิ่มเติมจากลูกค้า",
+      "en": "[OI-05] Anti-dump policy (product edit time/lock) — pending client input",
+      "zh": "[TODO_ZH]",
+      "$context": "Meeting #1 OI-05 — schema has Product.edit_lock_until reserved; UI text replaced when policy defined."
+    }
+  },
+
+  "myQuotations": {
+    "$context": "Meeting #1 Δ8 — supplier overrides own quotation data under conditions Admin defines",
+    "title":             { "th": "ใบเสนอราคาของฉัน","en": "My Quotations",  "zh": "[TODO_ZH]" },
+    "overrideData":      { "th": "ปรับข้อมูลเงื่อนไข", "en": "Override condition data", "zh": "[TODO_ZH]" },
+    "suspendedNotice":   { "th": "ใบเสนอราคานี้ถูก Admin ระงับ — กรุณาติดต่อทีมงาน", "en": "This quotation has been suspended by Admin — please contact us", "zh": "[TODO_ZH]" }
+  },
+
+  "profile": {
+    "title":             { "th": "โปรไฟล์ผู้จัดส่ง",  "en": "Supplier Profile", "zh": "[TODO_ZH]" },
+    "fields": {
+      "supplierName":    { "th": "ชื่อล้ง",          "en": "Supplier name",  "zh": "[TODO_ZH]" },
+      "location":        { "th": "ที่ตั้งสวน/ล้ง",    "en": "Farm/facility location", "zh": "[TODO_ZH]" },
+      "dailyCapacity":   { "th": "ความจุประจำวัน",   "en": "Daily capacity", "zh": "[TODO_ZH]" },
+      "cutOffTime":      { "th": "เวลาปิดรับงาน",   "en": "Cut-off time",   "zh": "[TODO_ZH]" },
+      "minLeadTime":     { "th": "ระยะเวลาขั้นต่ำ",   "en": "Minimum lead time", "zh": "[TODO_ZH]" }
+    }
+  }
+}

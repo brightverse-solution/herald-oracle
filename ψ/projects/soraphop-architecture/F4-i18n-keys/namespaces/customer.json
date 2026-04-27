@@ -1,0 +1,249 @@
+{
+  "$schema": "../_schema.md#namespace",
+  "$namespace": "customer",
+  "$description": "All Customer portal pages — homepage, catalog, promotions, cart, quotation, dashboard, orders, wallet. B2B+B2C share shell, divergence in cart + quotation flows (per Meeting #1).",
+  "$ownership": "PRISM (UI) + HERALD (copy) + CANVAS (components)",
+  "$plugin": "customer-portal-plugin",
+  "$ucs": ["UC-B05","UC-B06","UC-B07","UC-B08","UC-B09","UC-B10","UC-B11","UC-B12","UC-B13","UC-B14","UC-B15","UC-B16","UC-B17"],
+
+  "homepage": {
+    "$page": "C01 customer-homepage",
+    "title":             { "th": "หน้าแรก",        "en": "Home",           "zh": "[TODO_ZH]" },
+    "hero": {
+      "headline":        { "th": "ทุเรียน · มะพร้าว · ส่งตรงจากสวนถึงผู้นำเข้าจีน", "en": "Durian · Coconut · Direct from Thai farms to Chinese importers", "zh": "[TODO_ZH]" },
+      "subheadline":     { "th": "ผ่านมาตรฐาน GAP, GMP, HACCP — ตรวจสอบย้อนกลับได้ทุกตู้", "en": "GAP, GMP, HACCP certified — full traceability per container", "zh": "[TODO_ZH]" },
+      "ctaCatalog":      { "th": "ดูสินค้าทั้งหมด", "en": "Browse catalog", "zh": "[TODO_ZH]" },
+      "ctaQuotation":    { "th": "ขอใบเสนอราคา",  "en": "Request a quotation", "zh": "[TODO_ZH]" }
+    },
+    "section": {
+      "featured":        { "th": "สินค้าแนะนำ",     "en": "Featured products", "zh": "[TODO_ZH]" },
+      "promotions":      { "th": "โปรโมชันปัจจุบัน","en": "Current promotions", "zh": "[TODO_ZH]" },
+      "process":         { "th": "ขั้นตอนการสั่งซื้อ", "en": "How it works", "zh": "[TODO_ZH]" },
+      "strengths":       { "th": "ทำไมเลือกเรา",    "en": "Why Soraphop",    "zh": "[TODO_ZH]" },
+      "certifications":  { "th": "การรับรองมาตรฐาน","en": "Certifications",  "zh": "[TODO_ZH]" }
+    }
+  },
+
+  "catalog": {
+    "$page": "C02 customer-catalog (UC-B07)",
+    "title":             { "th": "แคตตาล็อกสินค้า", "en": "Product catalog", "zh": "[TODO_ZH]" },
+    "filter": {
+      "title":           { "th": "ตัวกรอง",         "en": "Filters",        "zh": "[TODO_ZH]" },
+      "category":        { "th": "หมวดหมู่",        "en": "Category",       "zh": "[TODO_ZH]" },
+      "grade":           { "th": "เกรด",            "en": "Grade",          "zh": "[TODO_ZH]" },
+      "size":            { "th": "ขนาด",            "en": "Size",           "zh": "[TODO_ZH]" },
+      "origin":          { "th": "แหล่งเพาะปลูก",   "en": "Origin",         "zh": "[TODO_ZH]" },
+      "certification":   { "th": "การรับรอง",       "en": "Certification",  "zh": "[TODO_ZH]" },
+      "priceRange":      { "th": "ช่วงราคา",        "en": "Price range",    "zh": "[TODO_ZH]" },
+      "clearAll":        { "th": "ล้างตัวกรองทั้งหมด", "en": "Clear all filters", "zh": "[TODO_ZH]" }
+    },
+    "category": {
+      "durian":          { "th": "ทุเรียน",         "en": "Durian",         "zh": "[TODO_ZH]" },
+      "coconut":         { "th": "มะพร้าว",        "en": "Coconut",        "zh": "[TODO_ZH]" },
+      "giftSet":         { "th": "ชุดของขวัญ",     "en": "Gift Set",       "zh": "[TODO_ZH]" },
+      "newArrival":      { "th": "สินค้าใหม่",      "en": "New Arrival",    "zh": "[TODO_ZH]" }
+    },
+    "product": {
+      "addToCart":       { "th": "เพิ่มลงตะกร้า",    "en": "Add to cart",    "zh": "[TODO_ZH]" },
+      "requestSample":   { "th": "ขอตัวอย่างสินค้า", "en": "Request sample", "zh": "[TODO_ZH]", "$context": "UC-B08, B2B only — show conditionally based on actor type" },
+      "specialRequest":  { "th": "เสนอสินค้าที่ต้องการ", "en": "Special request", "zh": "[TODO_ZH]", "$context": "UC-B09, B2B only" },
+      "priceB2C":        { "th": "ราคาขายปลีก",     "en": "Retail price",   "zh": "[TODO_ZH]" },
+      "priceB2B":        { "th": "ราคาขายส่ง",      "en": "Wholesale price", "zh": "[TODO_ZH]" },
+      "minOrder":        { "th": "จำนวนสั่งซื้อขั้นต่ำ", "en": "Min. order",   "zh": "[TODO_ZH]" },
+      "perBox":          { "th": "ต่อกล่อง",        "en": "per box",        "zh": "[TODO_ZH]" },
+      "perKg":           { "th": "ต่อกิโลกรัม",     "en": "per kg",         "zh": "[TODO_ZH]" },
+      "perContainer":    { "th": "ต่อตู้",           "en": "per container",  "zh": "[TODO_ZH]" },
+      "outOfStock":      { "th": "สินค้าหมด",       "en": "Out of stock",   "zh": "[TODO_ZH]" }
+    },
+    "empty":             { "th": "ไม่พบสินค้าตรงตามตัวกรอง", "en": "No products match your filters", "zh": "[TODO_ZH]" }
+  },
+
+  "promotions": {
+    "$page": "C03 customer-promotions",
+    "title":             { "th": "โปรโมชัน",        "en": "Promotions",     "zh": "[TODO_ZH]" },
+    "subtitle":          { "th": "ดีลพิเศษและส่วนลดสำหรับลูกค้าทุกระดับ", "en": "Special deals and discounts for every tier", "zh": "[TODO_ZH]" },
+    "badge": {
+      "newCustomer":     { "th": "ลูกค้าใหม่",      "en": "New customer",   "zh": "[TODO_ZH]" },
+      "bulkDiscount":    { "th": "ส่วนลดยกตู้",     "en": "Bulk discount",  "zh": "[TODO_ZH]" },
+      "freeShipping":    { "th": "ส่งฟรี",          "en": "Free shipping",  "zh": "[TODO_ZH]" },
+      "monthlyDeal":     { "th": "ดีลเดือนนี้",      "en": "Monthly deal",   "zh": "[TODO_ZH]" }
+    },
+    "validUntil":        { "th": "มีผลถึง {{date}}", "en": "Valid until {{date}}", "zh": "[TODO_ZH]" },
+    "viewProducts":      { "th": "ดูสินค้าในโปรโมชัน", "en": "View products in promotion", "zh": "[TODO_ZH]", "$context": "Meeting #1 Δ1 — promotion → product link" }
+  },
+
+  "cart": {
+    "$page": "C04 customer-shopping-cart (UC-B10)",
+    "$comment": "Meeting #1 Δ2 + Δ3 + Δ4 — B2B/B2C divergent UI, dual-currency display, B2C also requests quotations",
+    "title":             { "th": "ตะกร้าสินค้า",     "en": "Shopping cart",  "zh": "[TODO_ZH]" },
+    "empty":             { "th": "ตะกร้าของคุณว่างอยู่", "en": "Your cart is empty", "zh": "[TODO_ZH]" },
+    "emptyCta":          { "th": "ไปดูสินค้า",       "en": "Browse catalog", "zh": "[TODO_ZH]" },
+    "itemCount":         { "th": "{{count}} รายการ", "en": "{{count}} items", "zh": "[TODO_ZH]" },
+
+    "actorType": {
+      "$context": "Meeting #1 Δ — distinguish B2B vs B2C in cart UI",
+      "b2b":             { "th": "ลูกค้านิติบุคคล",    "en": "Business buyer (B2B)", "zh": "[TODO_ZH]" },
+      "b2c":             { "th": "ลูกค้าทั่วไป",       "en": "Retail buyer (B2C)",   "zh": "[TODO_ZH]" }
+    },
+
+    "transport": {
+      "$context": "Meeting #1 Δ2 — B2B picks transport mode + destination port. B2C system-default road+air (per OI-01, awaiting กฤษณะ detail).",
+      "title":           { "th": "การขนส่ง",        "en": "Shipping",       "zh": "[TODO_ZH]" },
+      "b2b": {
+        "modeLabel":     { "th": "ประเภทขนส่ง",     "en": "Transport mode", "zh": "[TODO_ZH]" },
+        "modeSea":       { "th": "ทางเรือ",         "en": "Sea freight",    "zh": "[TODO_ZH]" },
+        "modeRoad":      { "th": "ทางรถ",           "en": "Road freight",   "zh": "[TODO_ZH]" },
+        "modeAir":       { "th": "ทางเครื่องบิน",    "en": "Air freight",    "zh": "[TODO_ZH]" },
+        "portLabel":     { "th": "ท่าปลายทาง",      "en": "Destination port", "zh": "[TODO_ZH]" },
+        "portPlaceholder": { "th": "เช่น Shanghai, Guangzhou, Qingdao", "en": "e.g. Shanghai, Guangzhou, Qingdao", "zh": "[TODO_ZH]" },
+        "incoterms":     { "th": "INCOTERMS",      "en": "INCOTERMS",      "zh": "INCOTERMS" }
+      },
+      "b2c": {
+        "modeAuto":      { "th": "ขนส่งทางรถ + ทางเครื่องบิน (ระบบจัดให้)", "en": "Road + air (system default)", "zh": "[TODO_ZH]", "$context": "OI-01 awaiting คุณกฤษณะ detail" }
+      }
+    },
+
+    "dualCurrency": {
+      "$context": "Meeting #1 Δ3 — display estimate based on UI language",
+      "estimate":        { "th": "(ประมาณ)",       "en": "(estimate)",     "zh": "[TODO_ZH]" },
+      "fxNote":          { "th": "คำนวณจากค่าเงิน ณ ขณะนั้น — ราคาจริงคำนวณตอนชำระเงิน", "en": "Based on real-time FX — final amount confirmed at payment", "zh": "[TODO_ZH]" },
+      "rateAt":          { "th": "อัตราแลกเปลี่ยน ณ {{time}}", "en": "FX rate as of {{time}}", "zh": "[TODO_ZH]" }
+    },
+
+    "summary": {
+      "title":           { "th": "สรุปคำสั่งซื้อ",    "en": "Order summary",  "zh": "[TODO_ZH]" },
+      "subtotal":        { "th": "รวมราคาสินค้า",   "en": "Subtotal",       "zh": "[TODO_ZH]" },
+      "shipping":        { "th": "ค่าขนส่ง",        "en": "Shipping",       "zh": "[TODO_ZH]" },
+      "discount":        { "th": "ส่วนลด",         "en": "Discount",       "zh": "[TODO_ZH]" },
+      "tax":             { "th": "ภาษี",           "en": "Tax",            "zh": "[TODO_ZH]" },
+      "total":           { "th": "ยอดรวม",         "en": "Total",          "zh": "[TODO_ZH]" }
+    },
+
+    "quotation": {
+      "$context": "Meeting #1 Δ4 — UC-B11 actor expand: B2C may request quotations too",
+      "requestButton":   { "th": "ขอใบเสนอราคา",  "en": "Request quotation", "zh": "[TODO_ZH]" },
+      "infoB2c":         { "th": "ทีมงานจะส่งใบเสนอราคาทางอีเมลภายใน 1-2 วันทำการ", "en": "We'll email you a quotation within 1-2 business days", "zh": "[TODO_ZH]" }
+    },
+
+    "checkout": {
+      "ctaProceed":      { "th": "ดำเนินการชำระเงิน", "en": "Proceed to checkout", "zh": "[TODO_ZH]" },
+      "depositNotice": {
+        "$context": "UC-B12 — Phase 1 deposit 50%",
+        "th": "ชำระเงินงวดที่ 1 (มัดจำ 50%) เพื่อยืนยันคำสั่งซื้อ",
+        "en": "Pay Phase 1 (50% deposit) to confirm your order",
+        "zh": "[TODO_ZH]"
+      }
+    }
+  },
+
+  "quotation": {
+    "$pages": "C05 customer-quotation-detail (UC-B11) + C06 customer-quotation-list",
+    "list": {
+      "title":           { "th": "รายการใบเสนอราคา", "en": "Quotations",     "zh": "[TODO_ZH]" },
+      "empty":           { "th": "คุณยังไม่มีใบเสนอราคา", "en": "You have no quotations yet", "zh": "[TODO_ZH]" },
+      "filter": {
+        "all":           { "th": "ทั้งหมด",         "en": "All",            "zh": "[TODO_ZH]" },
+        "draft":         { "th": "ร่าง",            "en": "Draft",          "zh": "[TODO_ZH]" },
+        "pending":       { "th": "รอยืนยัน",        "en": "Pending",        "zh": "[TODO_ZH]" },
+        "confirmed":     { "th": "ยืนยันแล้ว",      "en": "Confirmed",      "zh": "[TODO_ZH]" },
+        "shipped":       { "th": "จัดส่งแล้ว",      "en": "Shipped",        "zh": "[TODO_ZH]" },
+        "completed":     { "th": "เสร็จสมบูรณ์",   "en": "Completed",      "zh": "[TODO_ZH]" },
+        "cancelled":     { "th": "ยกเลิก",         "en": "Cancelled",      "zh": "[TODO_ZH]" }
+      }
+    },
+    "detail": {
+      "title":           { "th": "รายละเอียดใบเสนอราคา", "en": "Quotation detail", "zh": "[TODO_ZH]" },
+      "qtNumber":        { "th": "เลขที่ใบเสนอราคา", "en": "Quotation #",   "zh": "[TODO_ZH]" },
+      "issuedAt":        { "th": "ออกเมื่อ",        "en": "Issued",         "zh": "[TODO_ZH]" },
+      "expiresAt":       { "th": "หมดอายุ",         "en": "Expires",        "zh": "[TODO_ZH]" },
+      "countdown":       { "th": "ยืนยันภายใน {{time}}", "en": "Confirm within {{time}}", "zh": "[TODO_ZH]", "$context": "UC-X04 5-7 day Countdown Timer" },
+      "expired":         { "th": "ใบเสนอราคานี้หมดอายุแล้ว", "en": "This quotation has expired", "zh": "[TODO_ZH]" },
+      "ctaConfirm":      { "th": "ยืนยันและชำระมัดจำ 50%", "en": "Confirm & pay 50% deposit", "zh": "[TODO_ZH]" },
+      "ctaReject":       { "th": "ปฏิเสธใบเสนอราคา", "en": "Reject quotation", "zh": "[TODO_ZH]" },
+      "termsTitle":      { "th": "เงื่อนไขการชำระเงิน", "en": "Payment terms", "zh": "[TODO_ZH]" },
+      "phase1":          { "th": "งวดที่ 1: มัดจำ 50%", "en": "Phase 1: 50% deposit", "zh": "[TODO_ZH]" },
+      "phase2":          { "th": "งวดที่ 2: 20% เมื่อปิดตู้ส่งออก", "en": "Phase 2: 20% on container close", "zh": "[TODO_ZH]" },
+      "phase3":          { "th": "งวดที่ 3: 30% หลัง QC ที่ปลายทาง", "en": "Phase 3: 30% after QC certificate", "zh": "[TODO_ZH]" }
+    }
+  },
+
+  "wallet": {
+    "$pages": "Wallet section (UC-B05 + UC-B06)",
+    "title":             { "th": "กระเป๋าเงิน E-Wallet", "en": "E-Wallet",   "zh": "[TODO_ZH]" },
+    "balance":           { "th": "ยอดคงเหลือ",    "en": "Balance",        "zh": "[TODO_ZH]" },
+    "topUp":             { "th": "เติมเงิน",        "en": "Top up",         "zh": "[TODO_ZH]" },
+    "withdraw":          { "th": "ถอนเงิน",        "en": "Withdraw",       "zh": "[TODO_ZH]" },
+    "history":           { "th": "ประวัติการทำรายการ", "en": "Transaction history", "zh": "[TODO_ZH]" },
+    "txnType": {
+      "deposit":         { "th": "เติมเงิน",        "en": "Deposit",        "zh": "[TODO_ZH]" },
+      "withdraw":        { "th": "ถอน",           "en": "Withdraw",       "zh": "[TODO_ZH]" },
+      "payment":         { "th": "ชำระค่าสินค้า",   "en": "Payment",        "zh": "[TODO_ZH]" },
+      "refund":          { "th": "คืนเงิน",        "en": "Refund",         "zh": "[TODO_ZH]" }
+    },
+    "topUpInstructions": {
+      "title":           { "th": "วิธีเติมเงิน",     "en": "How to top up",  "zh": "[TODO_ZH]" },
+      "step1":           { "th": "1. โอนเข้าบัญชีบริษัทตามรายละเอียดด้านล่าง", "en": "1. Transfer to the company account below", "zh": "[TODO_ZH]" },
+      "step2":           { "th": "2. ระบบจะตรวจสอบและเครดิตเข้า Wallet อัตโนมัติภายใน 5-30 นาที", "en": "2. System auto-credits to your Wallet within 5-30 minutes", "zh": "[TODO_ZH]", "$context": "UC-X01 Bank API verification" },
+      "step3":           { "th": "3. หากไม่ได้รับเครดิตภายใน 1 ชั่วโมง ติดต่อทีมงาน", "en": "3. Contact us if not credited within 1 hour", "zh": "[TODO_ZH]" }
+    }
+  },
+
+  "dashboard": {
+    "$page": "C07 customer-buyer-dashboard",
+    "title":             { "th": "แดชบอร์ดของฉัน", "en": "My dashboard",   "zh": "[TODO_ZH]" },
+    "greeting":          { "th": "สวัสดี {{name}}", "en": "Hello, {{name}}", "zh": "[TODO_ZH]" },
+    "card": {
+      "walletBalance":   { "th": "ยอด Wallet",     "en": "Wallet balance", "zh": "[TODO_ZH]" },
+      "activeOrders":    { "th": "ออเดอร์ที่กำลังดำเนินการ", "en": "Active orders", "zh": "[TODO_ZH]" },
+      "awaitingPayment": { "th": "รอชำระเงิน",     "en": "Awaiting payment", "zh": "[TODO_ZH]" },
+      "shippedOrders":   { "th": "จัดส่งแล้ว",      "en": "Shipped",        "zh": "[TODO_ZH]" },
+      "completedOrders": { "th": "เสร็จสมบูรณ์",    "en": "Completed",      "zh": "[TODO_ZH]" },
+      "pendingQuotations": { "th": "ใบเสนอราคารอยืนยัน", "en": "Pending quotations", "zh": "[TODO_ZH]" }
+    },
+    "financialVisibility": {
+      "$context": "UC-B16 — buyer sees aggregate financial state",
+      "title":           { "th": "ภาพรวมการเงิน",  "en": "Financial overview", "zh": "[TODO_ZH]" },
+      "totalSpend":      { "th": "ยอดใช้จ่ายทั้งหมด", "en": "Total spent", "zh": "[TODO_ZH]" },
+      "outstandingBalance": { "th": "ยอดค้างชำระ", "en": "Outstanding balance", "zh": "[TODO_ZH]" }
+    }
+  },
+
+  "orders": {
+    "$page": "C08 customer-my-orders + UC-B15 tracking",
+    "title":             { "th": "ออเดอร์ของฉัน",   "en": "My orders",      "zh": "[TODO_ZH]" },
+    "search":            { "th": "ค้นหาตามเลขออเดอร์ / สินค้า", "en": "Search by order # or product", "zh": "[TODO_ZH]" },
+    "table": {
+      "orderNo":         { "th": "เลขที่ออเดอร์",   "en": "Order #",        "zh": "[TODO_ZH]" },
+      "products":        { "th": "สินค้า",          "en": "Products",       "zh": "[TODO_ZH]" },
+      "totalAmount":     { "th": "ยอดรวม",         "en": "Total",          "zh": "[TODO_ZH]" },
+      "paymentStage":    { "th": "งวดการชำระ",     "en": "Payment stage",  "zh": "[TODO_ZH]" },
+      "status":          { "th": "สถานะ",          "en": "Status",         "zh": "[TODO_ZH]" },
+      "createdAt":       { "th": "วันที่สั่ง",        "en": "Order date",     "zh": "[TODO_ZH]" }
+    },
+    "tracking": {
+      "$context": "UC-B15 — real-time TH↔CN status",
+      "title":           { "th": "ติดตามสถานะการขนส่ง", "en": "Track shipment", "zh": "[TODO_ZH]" },
+      "stepCreated":     { "th": "สั่งซื้อ",         "en": "Ordered",        "zh": "[TODO_ZH]" },
+      "stepDeposit":     { "th": "ชำระมัดจำ",      "en": "Deposit paid",   "zh": "[TODO_ZH]" },
+      "stepAssigned":    { "th": "มอบหมายล้ง",     "en": "Supplier assigned", "zh": "[TODO_ZH]" },
+      "stepPacking":     { "th": "กำลังแพ็ค",      "en": "Packing",        "zh": "[TODO_ZH]" },
+      "stepShipped":     { "th": "ส่งออก",         "en": "Shipped",        "zh": "[TODO_ZH]" },
+      "stepInTransit":   { "th": "ระหว่างขนส่ง",   "en": "In transit",     "zh": "[TODO_ZH]" },
+      "stepArrived":     { "th": "ถึงปลายทาง",     "en": "Arrived",        "zh": "[TODO_ZH]" },
+      "stepInspected":   { "th": "ตรวจรับแล้ว",    "en": "Inspected",      "zh": "[TODO_ZH]" },
+      "stepCompleted":   { "th": "เสร็จสมบูรณ์",   "en": "Completed",      "zh": "[TODO_ZH]" }
+    }
+  },
+
+  "sample": {
+    "$context": "UC-B08 — Request Sample (B2B only)",
+    "title":             { "th": "ขอตัวอย่างสินค้า", "en": "Request product sample", "zh": "[TODO_ZH]" },
+    "intro":             { "th": "บอกเราว่าคุณสนใจสินค้าใดบ้าง — ทีมงานจะติดต่อกลับภายใน 2 วันทำการ", "en": "Tell us which products you're interested in — we'll respond within 2 business days", "zh": "[TODO_ZH]" }
+  },
+
+  "specialRequest": {
+    "$context": "UC-B09 — Special Request (B2B only)",
+    "title":             { "th": "เสนอสินค้าที่ต้องการ", "en": "Special request", "zh": "[TODO_ZH]" },
+    "intro":             { "th": "ไม่พบสินค้าที่ต้องการในแคตตาล็อก? ส่งความต้องการมา ทีมงานจะติดต่อสรรหาสินค้าให้", "en": "Can't find what you need? Send your spec — we'll source it for you.", "zh": "[TODO_ZH]" }
+  }
+}

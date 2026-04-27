@@ -1,0 +1,899 @@
+{
+  "common": {
+    "action": {
+      "save": "[TODO_ZH]",
+      "cancel": "[TODO_ZH]",
+      "submit": "[TODO_ZH]",
+      "confirm": "[TODO_ZH]",
+      "delete": "[TODO_ZH]",
+      "edit": "[TODO_ZH]",
+      "view": "[TODO_ZH]",
+      "add": "[TODO_ZH]",
+      "create": "[TODO_ZH]",
+      "update": "[TODO_ZH]",
+      "export": "[TODO_ZH]",
+      "import": "[TODO_ZH]",
+      "download": "[TODO_ZH]",
+      "upload": "[TODO_ZH]",
+      "filter": "[TODO_ZH]",
+      "search": "[TODO_ZH]",
+      "reset": "[TODO_ZH]",
+      "apply": "[TODO_ZH]",
+      "close": "[TODO_ZH]",
+      "verify": "[TODO_ZH]",
+      "approve": "[TODO_ZH]",
+      "reject": "[TODO_ZH]",
+      "next": "[TODO_ZH]",
+      "previous": "[TODO_ZH]",
+      "back": "[TODO_ZH]",
+      "continue": "[TODO_ZH]",
+      "selectAll": "[TODO_ZH]",
+      "clearAll": "[TODO_ZH]",
+      "refresh": "[TODO_ZH]",
+      "duplicate": "[TODO_ZH]",
+      "print": "[TODO_ZH]"
+    },
+    "label": {
+      "actions": "[TODO_ZH]",
+      "status": "[TODO_ZH]",
+      "type": "[TODO_ZH]",
+      "category": "[TODO_ZH]",
+      "date": "[TODO_ZH]",
+      "time": "[TODO_ZH]",
+      "amount": "[TODO_ZH]",
+      "quantity": "[TODO_ZH]",
+      "total": "[TODO_ZH]",
+      "subtotal": "[TODO_ZH]",
+      "name": "[TODO_ZH]",
+      "description": "[TODO_ZH]",
+      "notes": "[TODO_ZH]",
+      "address": "[TODO_ZH]",
+      "phone": "[TODO_ZH]",
+      "email": "[TODO_ZH]",
+      "createdAt": "[TODO_ZH]",
+      "updatedAt": "[TODO_ZH]",
+      "required": "[TODO_ZH]",
+      "optional": "[TODO_ZH]"
+    },
+    "state": {
+      "loading": "[TODO_ZH]",
+      "saving": "[TODO_ZH]",
+      "empty": "[TODO_ZH]",
+      "noResults": "[TODO_ZH]",
+      "success": "[TODO_ZH]",
+      "error": "[TODO_ZH]",
+      "pending": "[TODO_ZH]",
+      "processing": "[TODO_ZH]"
+    },
+    "pagination": {
+      "page": "[TODO_ZH]",
+      "of": "[TODO_ZH]",
+      "rowsPerPage": "[TODO_ZH]",
+      "showing": "[TODO_ZH]"
+    },
+    "alert": {
+      "packagingLowStock": "[TODO_ZH]",
+      "unsavedChanges": "[TODO_ZH]",
+      "deleteConfirm": "[TODO_ZH]"
+    },
+    "currency": {
+      "thb": "฿",
+      "cny": "¥",
+      "thbCode": "[TODO_ZH]",
+      "cnyCode": "[TODO_ZH]"
+    }
+  },
+  "auth": {
+    "signup": {
+      "title": "[TODO_ZH]",
+      "chooseType": "[TODO_ZH]",
+      "alreadyMember": "[TODO_ZH]",
+      "loginLink": "[TODO_ZH]",
+      "b2c": {
+        "title": "[TODO_ZH]",
+        "subtitle": "[TODO_ZH]",
+        "ctaSubmit": "[TODO_ZH]"
+      },
+      "b2b": {
+        "title": "[TODO_ZH]",
+        "subtitle": "[TODO_ZH]",
+        "approvalNotice": "[TODO_ZH]",
+        "companyName": {
+          "label": "[TODO_ZH]",
+          "placeholder": "[TODO_ZH]"
+        },
+        "taxId": {
+          "label": "[TODO_ZH]",
+          "placeholder": "[TODO_ZH]"
+        },
+        "documents": {
+          "label": "[TODO_ZH]",
+          "hint": "[TODO_ZH]"
+        },
+        "ctaSubmit": "[TODO_ZH]"
+      },
+      "fields": {
+        "fullName": "[TODO_ZH]",
+        "email": "[TODO_ZH]",
+        "phone": "[TODO_ZH]",
+        "password": "[TODO_ZH]",
+        "passwordConfirm": "[TODO_ZH]",
+        "passwordHint": "[TODO_ZH]",
+        "agreeTerms": "[TODO_ZH]"
+      },
+      "verifyEmail": {
+        "title": "[TODO_ZH]",
+        "body": "[TODO_ZH]",
+        "resend": "[TODO_ZH]",
+        "verifiedTitle": "[TODO_ZH]"
+      }
+    },
+    "login": {
+      "title": "[TODO_ZH]",
+      "subtitle": "[TODO_ZH]",
+      "fields": {
+        "emailOrPhone": "[TODO_ZH]",
+        "password": "[TODO_ZH]",
+        "rememberMe": "[TODO_ZH]"
+      },
+      "ctaSubmit": "[TODO_ZH]",
+      "forgotPassword": "[TODO_ZH]",
+      "noAccount": "[TODO_ZH]",
+      "signupLink": "[TODO_ZH]"
+    },
+    "logout": {
+      "label": "[TODO_ZH]",
+      "confirm": "[TODO_ZH]"
+    },
+    "twoFactor": {
+      "title": "[TODO_ZH]",
+      "setupTitle": "[TODO_ZH]",
+      "scanQr": "[TODO_ZH]",
+      "enterCode": "[TODO_ZH]",
+      "recoveryCodes": "[TODO_ZH]",
+      "recoveryHint": "[TODO_ZH]",
+      "verifyCta": "[TODO_ZH]"
+    },
+    "passwordReset": {
+      "title": "[TODO_ZH]",
+      "requestBody": "[TODO_ZH]",
+      "ctaRequest": "[TODO_ZH]",
+      "newPasswordTitle": "[TODO_ZH]",
+      "ctaSet": "[TODO_ZH]"
+    },
+    "approval": {
+      "statusPending": "[TODO_ZH]",
+      "statusApproved": "[TODO_ZH]",
+      "statusRejected": "[TODO_ZH]",
+      "rejectedReason": "[TODO_ZH]"
+    }
+  },
+  "nav": {
+    "topbar": {
+      "language": "[TODO_ZH]",
+      "languageTh": "泰语",
+      "languageEn": "英语",
+      "languageZh": "中文",
+      "notifications": "[TODO_ZH]",
+      "profile": "[TODO_ZH]",
+      "settings": "[TODO_ZH]"
+    },
+    "customer": {
+      "home": "[TODO_ZH]",
+      "catalog": "[TODO_ZH]",
+      "promotions": "[TODO_ZH]",
+      "cart": "[TODO_ZH]",
+      "quotations": "[TODO_ZH]",
+      "orders": "[TODO_ZH]",
+      "wallet": "[TODO_ZH]",
+      "dashboard": "[TODO_ZH]",
+      "profile": "[TODO_ZH]",
+      "addresses": "[TODO_ZH]",
+      "logout": "[TODO_ZH]"
+    },
+    "admin": {
+      "dashboard": "[TODO_ZH]",
+      "orderCase": "[TODO_ZH]",
+      "orderDetail": "[TODO_ZH]",
+      "claimMgmt": "[TODO_ZH]",
+      "supplierBillMgmt": "[TODO_ZH]",
+      "manageMaster": "[TODO_ZH]",
+      "manageSupplier": "[TODO_ZH]",
+      "manageProduct": "[TODO_ZH]",
+      "managePayment": "[TODO_ZH]",
+      "managePromotion": "[TODO_ZH]",
+      "manageQuotation": "[TODO_ZH]",
+      "b2bApprovals": "[TODO_ZH]",
+      "userManagement": "[TODO_ZH]",
+      "auditLog": "[TODO_ZH]",
+      "reports": "[TODO_ZH]",
+      "profile": "[TODO_ZH]"
+    },
+    "supplier": {
+      "dashboard": "[TODO_ZH]",
+      "orderCase": "[TODO_ZH]",
+      "generateBarcode": "[TODO_ZH]",
+      "invoiceList": "[TODO_ZH]",
+      "packagingInv": "[TODO_ZH]",
+      "products": "[TODO_ZH]",
+      "myQuotations": "[TODO_ZH]",
+      "profile": "[TODO_ZH]"
+    },
+    "qc": {
+      "dashboard": "[TODO_ZH]",
+      "createClaim": "[TODO_ZH]",
+      "claimDetail": "[TODO_ZH]",
+      "inspectionRecord": "[TODO_ZH]",
+      "certificate": "[TODO_ZH]",
+      "tracking": "[TODO_ZH]"
+    },
+    "breadcrumbs": {
+      "separator": " / ",
+      "back": "[TODO_ZH]"
+    },
+    "footer": {
+      "rights": "[TODO_ZH]",
+      "terms": "[TODO_ZH]",
+      "privacy": "[TODO_ZH]",
+      "contact": "[TODO_ZH]"
+    }
+  },
+  "customer": {
+    "homepage": {
+      "title": "[TODO_ZH]",
+      "hero": {
+        "headline": "[TODO_ZH]",
+        "subheadline": "[TODO_ZH]",
+        "ctaCatalog": "[TODO_ZH]",
+        "ctaQuotation": "[TODO_ZH]"
+      },
+      "section": {
+        "featured": "[TODO_ZH]",
+        "promotions": "[TODO_ZH]",
+        "process": "[TODO_ZH]",
+        "strengths": "[TODO_ZH]",
+        "certifications": "[TODO_ZH]"
+      }
+    },
+    "catalog": {
+      "title": "[TODO_ZH]",
+      "filter": {
+        "title": "[TODO_ZH]",
+        "category": "[TODO_ZH]",
+        "grade": "[TODO_ZH]",
+        "size": "[TODO_ZH]",
+        "origin": "[TODO_ZH]",
+        "certification": "[TODO_ZH]",
+        "priceRange": "[TODO_ZH]",
+        "clearAll": "[TODO_ZH]"
+      },
+      "category": {
+        "durian": "[TODO_ZH]",
+        "coconut": "[TODO_ZH]",
+        "giftSet": "[TODO_ZH]",
+        "newArrival": "[TODO_ZH]"
+      },
+      "product": {
+        "addToCart": "[TODO_ZH]",
+        "requestSample": "[TODO_ZH]",
+        "specialRequest": "[TODO_ZH]",
+        "priceB2C": "[TODO_ZH]",
+        "priceB2B": "[TODO_ZH]",
+        "minOrder": "[TODO_ZH]",
+        "perBox": "[TODO_ZH]",
+        "perKg": "[TODO_ZH]",
+        "perContainer": "[TODO_ZH]",
+        "outOfStock": "[TODO_ZH]"
+      },
+      "empty": "[TODO_ZH]"
+    },
+    "promotions": {
+      "title": "[TODO_ZH]",
+      "subtitle": "[TODO_ZH]",
+      "badge": {
+        "newCustomer": "[TODO_ZH]",
+        "bulkDiscount": "[TODO_ZH]",
+        "freeShipping": "[TODO_ZH]",
+        "monthlyDeal": "[TODO_ZH]"
+      },
+      "validUntil": "[TODO_ZH]",
+      "viewProducts": "[TODO_ZH]"
+    },
+    "cart": {
+      "title": "[TODO_ZH]",
+      "empty": "[TODO_ZH]",
+      "emptyCta": "[TODO_ZH]",
+      "itemCount": "[TODO_ZH]",
+      "actorType": {
+        "b2b": "[TODO_ZH]",
+        "b2c": "[TODO_ZH]"
+      },
+      "transport": {
+        "title": "[TODO_ZH]",
+        "b2b": {
+          "modeLabel": "[TODO_ZH]",
+          "modeSea": "[TODO_ZH]",
+          "modeRoad": "[TODO_ZH]",
+          "modeAir": "[TODO_ZH]",
+          "portLabel": "[TODO_ZH]",
+          "portPlaceholder": "[TODO_ZH]",
+          "incoterms": "INCOTERMS"
+        },
+        "b2c": {
+          "modeAuto": "[TODO_ZH]"
+        }
+      },
+      "dualCurrency": {
+        "estimate": "[TODO_ZH]",
+        "fxNote": "[TODO_ZH]",
+        "rateAt": "[TODO_ZH]"
+      },
+      "summary": {
+        "title": "[TODO_ZH]",
+        "subtotal": "[TODO_ZH]",
+        "shipping": "[TODO_ZH]",
+        "discount": "[TODO_ZH]",
+        "tax": "[TODO_ZH]",
+        "total": "[TODO_ZH]"
+      },
+      "quotation": {
+        "requestButton": "[TODO_ZH]",
+        "infoB2c": "[TODO_ZH]"
+      },
+      "checkout": {
+        "ctaProceed": "[TODO_ZH]",
+        "depositNotice": "[TODO_ZH]"
+      }
+    },
+    "quotation": {
+      "list": {
+        "title": "[TODO_ZH]",
+        "empty": "[TODO_ZH]",
+        "filter": {
+          "all": "[TODO_ZH]",
+          "draft": "[TODO_ZH]",
+          "pending": "[TODO_ZH]",
+          "confirmed": "[TODO_ZH]",
+          "shipped": "[TODO_ZH]",
+          "completed": "[TODO_ZH]",
+          "cancelled": "[TODO_ZH]"
+        }
+      },
+      "detail": {
+        "title": "[TODO_ZH]",
+        "qtNumber": "[TODO_ZH]",
+        "issuedAt": "[TODO_ZH]",
+        "expiresAt": "[TODO_ZH]",
+        "countdown": "[TODO_ZH]",
+        "expired": "[TODO_ZH]",
+        "ctaConfirm": "[TODO_ZH]",
+        "ctaReject": "[TODO_ZH]",
+        "termsTitle": "[TODO_ZH]",
+        "phase1": "[TODO_ZH]",
+        "phase2": "[TODO_ZH]",
+        "phase3": "[TODO_ZH]"
+      }
+    },
+    "wallet": {
+      "title": "[TODO_ZH]",
+      "balance": "[TODO_ZH]",
+      "topUp": "[TODO_ZH]",
+      "withdraw": "[TODO_ZH]",
+      "history": "[TODO_ZH]",
+      "txnType": {
+        "deposit": "[TODO_ZH]",
+        "withdraw": "[TODO_ZH]",
+        "payment": "[TODO_ZH]",
+        "refund": "[TODO_ZH]"
+      },
+      "topUpInstructions": {
+        "title": "[TODO_ZH]",
+        "step1": "[TODO_ZH]",
+        "step2": "[TODO_ZH]",
+        "step3": "[TODO_ZH]"
+      }
+    },
+    "dashboard": {
+      "title": "[TODO_ZH]",
+      "greeting": "[TODO_ZH]",
+      "card": {
+        "walletBalance": "[TODO_ZH]",
+        "activeOrders": "[TODO_ZH]",
+        "awaitingPayment": "[TODO_ZH]",
+        "shippedOrders": "[TODO_ZH]",
+        "completedOrders": "[TODO_ZH]",
+        "pendingQuotations": "[TODO_ZH]"
+      },
+      "financialVisibility": {
+        "title": "[TODO_ZH]",
+        "totalSpend": "[TODO_ZH]",
+        "outstandingBalance": "[TODO_ZH]"
+      }
+    },
+    "orders": {
+      "title": "[TODO_ZH]",
+      "search": "[TODO_ZH]",
+      "table": {
+        "orderNo": "[TODO_ZH]",
+        "products": "[TODO_ZH]",
+        "totalAmount": "[TODO_ZH]",
+        "paymentStage": "[TODO_ZH]",
+        "status": "[TODO_ZH]",
+        "createdAt": "[TODO_ZH]"
+      },
+      "tracking": {
+        "title": "[TODO_ZH]",
+        "stepCreated": "[TODO_ZH]",
+        "stepDeposit": "[TODO_ZH]",
+        "stepAssigned": "[TODO_ZH]",
+        "stepPacking": "[TODO_ZH]",
+        "stepShipped": "[TODO_ZH]",
+        "stepInTransit": "[TODO_ZH]",
+        "stepArrived": "[TODO_ZH]",
+        "stepInspected": "[TODO_ZH]",
+        "stepCompleted": "[TODO_ZH]"
+      }
+    },
+    "sample": {
+      "title": "[TODO_ZH]",
+      "intro": "[TODO_ZH]"
+    },
+    "specialRequest": {
+      "title": "[TODO_ZH]",
+      "intro": "[TODO_ZH]"
+    }
+  },
+  "admin": {
+    "dashboard": {
+      "title": "[TODO_ZH]",
+      "kpi": {
+        "activeOrders": "[TODO_ZH]",
+        "supplierCapacity": "[TODO_ZH]",
+        "boxInventory": "[TODO_ZH]",
+        "pendingBills": "[TODO_ZH]",
+        "pendingApprovals": "[TODO_ZH]"
+      }
+    },
+    "b2bApproval": {
+      "title": "[TODO_ZH]",
+      "table": {
+        "applicant": "[TODO_ZH]",
+        "company": "[TODO_ZH]",
+        "taxId": "[TODO_ZH]",
+        "documents": "[TODO_ZH]",
+        "submittedAt": "[TODO_ZH]"
+      },
+      "ctaApprove": "[TODO_ZH]",
+      "ctaReject": "[TODO_ZH]",
+      "rejectReasonLabel": "[TODO_ZH]"
+    },
+    "orderCase": {
+      "title": "[TODO_ZH]",
+      "subtitle": "[TODO_ZH]",
+      "filter": {
+        "all": "[TODO_ZH]",
+        "awaitingDeposit": "[TODO_ZH]",
+        "awaitingAssign": "[TODO_ZH]",
+        "inProgress": "[TODO_ZH]",
+        "shipped": "[TODO_ZH]",
+        "atDestination": "[TODO_ZH]",
+        "completed": "[TODO_ZH]",
+        "disputed": "[TODO_ZH]"
+      },
+      "assignSupplier": {
+        "ctaButton": "[TODO_ZH]",
+        "modalTitle": "[TODO_ZH]",
+        "supplierLabel": "[TODO_ZH]",
+        "boxAllocLabel": "[TODO_ZH]",
+        "capacityHint": "[TODO_ZH]"
+      },
+      "verifyPayment": {
+        "phase1Title": "[TODO_ZH]",
+        "phase2Title": "[TODO_ZH]",
+        "phase3Title": "[TODO_ZH]",
+        "ctaVerify": "[TODO_ZH]",
+        "ctaNotifyBuyer": "[TODO_ZH]"
+      },
+      "authorizeShip": {
+        "ctaButton": "[TODO_ZH]",
+        "checklist": "[TODO_ZH]"
+      }
+    },
+    "claimMgmt": {
+      "title": "[TODO_ZH]",
+      "table": {
+        "claimNo": "[TODO_ZH]",
+        "orderNo": "[TODO_ZH]",
+        "supplier": "[TODO_ZH]",
+        "damageRate": "[TODO_ZH]",
+        "deductionAmount": "[TODO_ZH]"
+      },
+      "deductionRule": {
+        "thresholdLabel": "[TODO_ZH]",
+        "thresholdHint": "[TODO_ZH]"
+      }
+    },
+    "supplierBill": {
+      "title": "[TODO_ZH]",
+      "table": {
+        "billNo": "[TODO_ZH]",
+        "supplier": "[TODO_ZH]",
+        "grossAmount": "[TODO_ZH]",
+        "boxDeduction": "[TODO_ZH]",
+        "claimDeduction": "[TODO_ZH]",
+        "netAmount": "[TODO_ZH]"
+      },
+      "release": {
+        "ctaButton": "[TODO_ZH]",
+        "confirmTitle": "[TODO_ZH]"
+      }
+    },
+    "manageMaster": {
+      "title": "[TODO_ZH]",
+      "supplier": {
+        "title": "[TODO_ZH]",
+        "subtitle": "[TODO_ZH]",
+        "table": {
+          "supplierName": "[TODO_ZH]",
+          "location": "[TODO_ZH]",
+          "dailyCapacity": "[TODO_ZH]",
+          "currentLoad": "[TODO_ZH]",
+          "internalFlag": "[TODO_ZH]"
+        },
+        "packaging": {
+          "allocate": "[TODO_ZH]",
+          "minThreshold": "[TODO_ZH]",
+          "alertSubscribers": "[TODO_ZH]",
+          "history": "[TODO_ZH]"
+        }
+      },
+      "product": {
+        "title": "[TODO_ZH]",
+        "addProduct": "[TODO_ZH]",
+        "form": {
+          "name": "[TODO_ZH]",
+          "category": "[TODO_ZH]",
+          "grade": "[TODO_ZH]",
+          "size": "[TODO_ZH]",
+          "priceB2B": "[TODO_ZH]",
+          "priceB2C": "[TODO_ZH]",
+          "sku": "[TODO_ZH]",
+          "specialty": "[TODO_ZH]"
+        }
+      },
+      "payment": {
+        "title": "[TODO_ZH]",
+        "phasedRules": "[TODO_ZH]",
+        "fxRate": "[TODO_ZH]",
+        "boxValuePerUnit": "[TODO_ZH]"
+      },
+      "promotion": {
+        "title": "[TODO_ZH]",
+        "linkProduct": {
+          "title": "[TODO_ZH]",
+          "ctaPick": "[TODO_ZH]",
+          "unitMismatchWarning": "[TODO_ZH]"
+        },
+        "form": {
+          "name": "[TODO_ZH]",
+          "period": "[TODO_ZH]",
+          "weight": "[TODO_ZH]",
+          "quantity": "[TODO_ZH]"
+        }
+      },
+      "quotation": {
+        "title": "[TODO_ZH]",
+        "conditions": {
+          "title": "[TODO_ZH]",
+          "addCategory": "[TODO_ZH]",
+          "placeholderTodoOpenItem3": "[TODO_ZH]"
+        },
+        "suspendButton": "[TODO_ZH]",
+        "suspendReason": "[TODO_ZH]"
+      }
+    },
+    "boxReconcile": {
+      "title": "[TODO_ZH]",
+      "allocated": "[TODO_ZH]",
+      "actualUsed": "[TODO_ZH]",
+      "missing": "[TODO_ZH]",
+      "deductionAmount": "[TODO_ZH]"
+    },
+    "userManagement": {
+      "title": "[TODO_ZH]",
+      "roleLabel": {
+        "superAdmin": "[TODO_ZH]",
+        "admin": "[TODO_ZH]",
+        "supplier": "[TODO_ZH]",
+        "qcLogistics": "[TODO_ZH]",
+        "buyerB2B": "[TODO_ZH]",
+        "buyerB2C": "[TODO_ZH]"
+      }
+    }
+  },
+  "supplier": {
+    "dashboard": {
+      "title": "[TODO_ZH]",
+      "card": {
+        "assignedOrders": "[TODO_ZH]",
+        "inProgress": "[TODO_ZH]",
+        "shipped": "[TODO_ZH]",
+        "pendingPayment": "[TODO_ZH]"
+      }
+    },
+    "orderCase": {
+      "title": "[TODO_ZH]",
+      "acceptTask": {
+        "ctaButton": "[TODO_ZH]",
+        "rejectButton": "[TODO_ZH]"
+      },
+      "submitDetails": {
+        "title": "[TODO_ZH]",
+        "containerNo": "[TODO_ZH]",
+        "containerNoPlaceholder": "[TODO_ZH]",
+        "sealNo": "[TODO_ZH]",
+        "grossWeight": "[TODO_ZH]",
+        "productionDate": "[TODO_ZH]",
+        "lotNo": "[TODO_ZH]",
+        "uploadDocs": "[TODO_ZH]",
+        "ctaSubmit": "[TODO_ZH]"
+      }
+    },
+    "generateBarcode": {
+      "title": "[TODO_ZH]",
+      "selectOrderFirst": "[TODO_ZH]",
+      "qrTypeLabel": "[TODO_ZH]",
+      "qrTypePerItem": "[TODO_ZH]",
+      "qrTypePerBox": "[TODO_ZH]",
+      "ctaGenerate": "[TODO_ZH]",
+      "history": "[TODO_ZH]"
+    },
+    "packagingInventory": {
+      "title": "[TODO_ZH]",
+      "currentStock": "[TODO_ZH]",
+      "withdraw": "[TODO_ZH]",
+      "withdrawHistory": "[TODO_ZH]",
+      "lowStockAlert": "[TODO_ZH]"
+    },
+    "invoiceList": {
+      "title": "[TODO_ZH]",
+      "submitBill": "[TODO_ZH]",
+      "table": {
+        "billNo": "[TODO_ZH]",
+        "orderNo": "[TODO_ZH]",
+        "submittedAt": "[TODO_ZH]",
+        "grossAmount": "[TODO_ZH]",
+        "deductions": "[TODO_ZH]",
+        "netAmount": "[TODO_ZH]",
+        "status": "[TODO_ZH]"
+      },
+      "appeal": {
+        "ctaButton": "[TODO_ZH]"
+      }
+    },
+    "myProducts": {
+      "title": "[TODO_ZH]",
+      "publishProduct": "[TODO_ZH]",
+      "editLockNotice": "[TODO_ZH]"
+    },
+    "myQuotations": {
+      "title": "[TODO_ZH]",
+      "overrideData": "[TODO_ZH]",
+      "suspendedNotice": "[TODO_ZH]"
+    },
+    "profile": {
+      "title": "[TODO_ZH]",
+      "fields": {
+        "supplierName": "[TODO_ZH]",
+        "location": "[TODO_ZH]",
+        "dailyCapacity": "[TODO_ZH]",
+        "cutOffTime": "[TODO_ZH]",
+        "minLeadTime": "[TODO_ZH]"
+      }
+    }
+  },
+  "qc": {
+    "dashboard": {
+      "title": "[TODO_ZH]",
+      "card": {
+        "pendingInspection": "[TODO_ZH]",
+        "openClaims": "[TODO_ZH]",
+        "certIssued": "[TODO_ZH]"
+      }
+    },
+    "createClaim": {
+      "title": "[TODO_ZH]",
+      "step1Title": "[TODO_ZH]",
+      "step2Title": "[TODO_ZH]",
+      "selectOrder": "[TODO_ZH]",
+      "selectContainer": "[TODO_ZH]"
+    },
+    "claimDetail": {
+      "title": "[TODO_ZH]",
+      "inspectionForm": {
+        "title": "[TODO_ZH]",
+        "inspector": "[TODO_ZH]",
+        "inspectionDate": "[TODO_ZH]",
+        "result": "[TODO_ZH]",
+        "resultPass": "[TODO_ZH]",
+        "resultPartial": "[TODO_ZH]",
+        "resultFail": "[TODO_ZH]",
+        "damagedBoxes": "[TODO_ZH]",
+        "damageRate": "[TODO_ZH]",
+        "damageRateAuto": "[TODO_ZH]",
+        "causeOfDamage": "[TODO_ZH]",
+        "causePhysical": "[TODO_ZH]",
+        "causeDisease": "[TODO_ZH]",
+        "causeRot": "[TODO_ZH]",
+        "causeOther": "[TODO_ZH]",
+        "inspectorNotes": "[TODO_ZH]",
+        "uploadPhotos": "[TODO_ZH]",
+        "temperatureLog": "[TODO_ZH]"
+      }
+    },
+    "certificate": {
+      "title": "[TODO_ZH]",
+      "issueButton": "[TODO_ZH]",
+      "certNo": "[TODO_ZH]",
+      "issuedAt": "[TODO_ZH]",
+      "downloadPdf": "[TODO_ZH]"
+    }
+  },
+  "financial": {
+    "phase": {
+      "phase1": "[TODO_ZH]",
+      "phase1Short": "[TODO_ZH]",
+      "phase2": "[TODO_ZH]",
+      "phase2Short": "[TODO_ZH]",
+      "phase3": "[TODO_ZH]",
+      "phase3Short": "[TODO_ZH]",
+      "deposit": "[TODO_ZH]",
+      "shipping": "[TODO_ZH]",
+      "final": "[TODO_ZH]"
+    },
+    "paymentStatus": {
+      "pending": "[TODO_ZH]",
+      "paid": "[TODO_ZH]",
+      "partial": "[TODO_ZH]",
+      "phase1Paid": "[TODO_ZH]",
+      "phase2Paid": "[TODO_ZH]",
+      "phase3Paid": "[TODO_ZH]",
+      "overdue": "[TODO_ZH]",
+      "verifying": "[TODO_ZH]",
+      "rejected": "[TODO_ZH]",
+      "refunded": "[TODO_ZH]"
+    },
+    "method": {
+      "bankTransfer": "[TODO_ZH]",
+      "promptPay": "PromptPay",
+      "creditCard": "[TODO_ZH]",
+      "alipay": "支付宝",
+      "wechatPay": "微信支付",
+      "wallet": "[TODO_ZH]"
+    },
+    "fx": {
+      "rateSource": "[TODO_ZH]",
+      "estimateLabel": "[TODO_ZH]",
+      "lastUpdated": "[TODO_ZH]",
+      "disclaimer": "[TODO_ZH]"
+    },
+    "wallet": {
+      "balance": "[TODO_ZH]",
+      "topUp": "[TODO_ZH]",
+      "withdraw": "[TODO_ZH]",
+      "history": "[TODO_ZH]"
+    },
+    "claim": {
+      "thresholdLabel": "[TODO_ZH]",
+      "deductionFromPhase3": "[TODO_ZH]",
+      "appealAvailable": "[TODO_ZH]"
+    },
+    "boxValuation": {
+      "perUnitLabel": "[TODO_ZH]",
+      "missingDeduction": "[TODO_ZH]"
+    }
+  },
+  "errors": {
+    "validation": {
+      "required": "[TODO_ZH]",
+      "email": "[TODO_ZH]",
+      "phone": "[TODO_ZH]",
+      "minLength": "[TODO_ZH]",
+      "maxLength": "[TODO_ZH]",
+      "minValue": "[TODO_ZH]",
+      "maxValue": "[TODO_ZH]",
+      "passwordMatch": "[TODO_ZH]",
+      "taxId": "[TODO_ZH]",
+      "fileSize": "[TODO_ZH]",
+      "fileType": "[TODO_ZH]"
+    },
+    "auth": {
+      "invalidCredentials": "[TODO_ZH]",
+      "accountLocked": "[TODO_ZH]",
+      "emailNotVerified": "[TODO_ZH]",
+      "b2bPending": "[TODO_ZH]",
+      "b2bRejected": "[TODO_ZH]",
+      "twoFactorInvalid": "[TODO_ZH]",
+      "sessionExpired": "[TODO_ZH]",
+      "permissionDenied": "[TODO_ZH]"
+    },
+    "payment": {
+      "insufficientWallet": "[TODO_ZH]",
+      "fxUnavailable": "[TODO_ZH]",
+      "bankApiTimeout": "[TODO_ZH]",
+      "phaseAlreadyPaid": "[TODO_ZH]",
+      "phaseOutOfOrder": "[TODO_ZH]"
+    },
+    "order": {
+      "outOfStock": "[TODO_ZH]",
+      "minOrderNotMet": "[TODO_ZH]",
+      "quotationExpired": "[TODO_ZH]",
+      "supplierCapacityExceeded": "[TODO_ZH]"
+    },
+    "barcode": {
+      "selectOrderFirst": "[TODO_ZH]"
+    },
+    "promotion": {
+      "unitMismatch": "[TODO_ZH]"
+    },
+    "packaging": {
+      "lowStock": "[TODO_ZH]",
+      "outOfStock": "[TODO_ZH]",
+      "withdrawExceedsStock": "[TODO_ZH]"
+    },
+    "qc": {
+      "damageRateInvalid": "[TODO_ZH]",
+      "photoRequired": "[TODO_ZH]"
+    },
+    "system": {
+      "network": "[TODO_ZH]",
+      "serverError": "[TODO_ZH]",
+      "rateLimited": "[TODO_ZH]",
+      "maintenance": "[TODO_ZH]",
+      "notFound": "[TODO_ZH]"
+    }
+  },
+  "meta": {
+    "siteName": "[TODO_ZH]",
+    "tagline": "[TODO_ZH]",
+    "title": {
+      "home": "[TODO_ZH]",
+      "catalog": "[TODO_ZH]",
+      "promotions": "[TODO_ZH]",
+      "cart": "[TODO_ZH]",
+      "quotationDetail": "[TODO_ZH]",
+      "quotationList": "[TODO_ZH]",
+      "buyerDashboard": "[TODO_ZH]",
+      "myOrders": "[TODO_ZH]",
+      "wallet": "[TODO_ZH]",
+      "signup": "[TODO_ZH]",
+      "login": "[TODO_ZH]",
+      "adminDashboard": "[TODO_ZH]",
+      "adminOrderCase": "[TODO_ZH]",
+      "adminOrderDetail": "[TODO_ZH]",
+      "adminClaimMgmt": "[TODO_ZH]",
+      "adminSupplierBill": "[TODO_ZH]",
+      "adminManageSupplier": "[TODO_ZH]",
+      "adminManageProduct": "[TODO_ZH]",
+      "adminManagePayment": "[TODO_ZH]",
+      "adminManagePromotion": "[TODO_ZH]",
+      "adminManageQuotation": "[TODO_ZH]",
+      "adminB2bApprovals": "[TODO_ZH]",
+      "supplierDashboard": "[TODO_ZH]",
+      "supplierOrderCase": "[TODO_ZH]",
+      "supplierBarcode": "[TODO_ZH]",
+      "supplierBills": "[TODO_ZH]",
+      "supplierPackaging": "[TODO_ZH]",
+      "supplierProfile": "[TODO_ZH]",
+      "qcDashboard": "[TODO_ZH]",
+      "qcCreateClaim": "[TODO_ZH]",
+      "qcClaimDetail": "[TODO_ZH]",
+      "qcCertificate": "[TODO_ZH]",
+      "notFound": "[TODO_ZH]",
+      "error": "[TODO_ZH]"
+    },
+    "ogDescription": {
+      "default": "[TODO_ZH]"
+    }
+  }
+}

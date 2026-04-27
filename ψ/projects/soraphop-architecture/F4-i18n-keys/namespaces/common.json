@@ -1,0 +1,108 @@
+{
+  "$schema": "../_schema.md#namespace",
+  "$namespace": "common",
+  "$description": "Universal action labels, status pills, and shared UI vocabulary used across every portal.",
+  "$ownership": "shared (all teams)",
+  "$plugin": "common-actions-plugin",
+
+  "action": {
+    "save":           { "th": "บันทึก",     "en": "Save",     "zh": "[TODO_ZH]" },
+    "cancel":         { "th": "ยกเลิก",      "en": "Cancel",   "zh": "[TODO_ZH]" },
+    "submit":         { "th": "ส่ง",          "en": "Submit",   "zh": "[TODO_ZH]" },
+    "confirm":        { "th": "ยืนยัน",      "en": "Confirm",  "zh": "[TODO_ZH]" },
+    "delete":         { "th": "ลบ",          "en": "Delete",   "zh": "[TODO_ZH]" },
+    "edit":           { "th": "แก้ไข",       "en": "Edit",     "zh": "[TODO_ZH]" },
+    "view":           { "th": "ดู",           "en": "View",     "zh": "[TODO_ZH]" },
+    "add":            { "th": "เพิ่ม",        "en": "Add",      "zh": "[TODO_ZH]" },
+    "create":         { "th": "สร้าง",        "en": "Create",   "zh": "[TODO_ZH]" },
+    "update":         { "th": "อัปเดต",      "en": "Update",   "zh": "[TODO_ZH]" },
+    "export":         { "th": "ส่งออก",      "en": "Export",   "zh": "[TODO_ZH]" },
+    "import":         { "th": "นำเข้า",       "en": "Import",   "zh": "[TODO_ZH]" },
+    "download":       { "th": "ดาวน์โหลด",  "en": "Download", "zh": "[TODO_ZH]" },
+    "upload":         { "th": "อัปโหลด",     "en": "Upload",   "zh": "[TODO_ZH]" },
+    "filter":         { "th": "กรอง",        "en": "Filter",   "zh": "[TODO_ZH]" },
+    "search":         { "th": "ค้นหา",       "en": "Search",   "zh": "[TODO_ZH]" },
+    "reset":          { "th": "รีเซ็ต",       "en": "Reset",    "zh": "[TODO_ZH]" },
+    "apply":          { "th": "ใช้งาน",      "en": "Apply",    "zh": "[TODO_ZH]" },
+    "close":          { "th": "ปิด",         "en": "Close",    "zh": "[TODO_ZH]" },
+    "verify":         { "th": "ตรวจสอบ",    "en": "Verify",   "zh": "[TODO_ZH]" },
+    "approve":        { "th": "อนุมัติ",      "en": "Approve",  "zh": "[TODO_ZH]" },
+    "reject":         { "th": "ปฏิเสธ",       "en": "Reject",   "zh": "[TODO_ZH]" },
+    "next":           { "th": "ถัดไป",        "en": "Next",     "zh": "[TODO_ZH]" },
+    "previous":       { "th": "ก่อนหน้า",    "en": "Previous", "zh": "[TODO_ZH]" },
+    "back":           { "th": "ย้อนกลับ",    "en": "Back",     "zh": "[TODO_ZH]" },
+    "continue":       { "th": "ดำเนินการต่อ", "en": "Continue", "zh": "[TODO_ZH]" },
+    "selectAll":      { "th": "เลือกทั้งหมด", "en": "Select all", "zh": "[TODO_ZH]" },
+    "clearAll":       { "th": "ล้างทั้งหมด",  "en": "Clear all",  "zh": "[TODO_ZH]" },
+    "refresh":        { "th": "รีเฟรช",       "en": "Refresh",   "zh": "[TODO_ZH]" },
+    "duplicate":      { "th": "คัดลอก",       "en": "Duplicate", "zh": "[TODO_ZH]" },
+    "print":          { "th": "พิมพ์",        "en": "Print",     "zh": "[TODO_ZH]" }
+  },
+
+  "label": {
+    "actions":        { "th": "การดำเนินการ", "en": "Actions",  "zh": "[TODO_ZH]" },
+    "status":         { "th": "สถานะ",       "en": "Status",   "zh": "[TODO_ZH]" },
+    "type":           { "th": "ประเภท",      "en": "Type",     "zh": "[TODO_ZH]" },
+    "category":       { "th": "หมวดหมู่",    "en": "Category", "zh": "[TODO_ZH]" },
+    "date":           { "th": "วันที่",       "en": "Date",     "zh": "[TODO_ZH]" },
+    "time":           { "th": "เวลา",        "en": "Time",     "zh": "[TODO_ZH]" },
+    "amount":         { "th": "จำนวนเงิน",   "en": "Amount",   "zh": "[TODO_ZH]" },
+    "quantity":       { "th": "จำนวน",       "en": "Quantity", "zh": "[TODO_ZH]" },
+    "total":          { "th": "ยอดรวม",      "en": "Total",    "zh": "[TODO_ZH]" },
+    "subtotal":       { "th": "ยอดย่อย",     "en": "Subtotal", "zh": "[TODO_ZH]" },
+    "name":           { "th": "ชื่อ",         "en": "Name",     "zh": "[TODO_ZH]" },
+    "description":    { "th": "รายละเอียด",  "en": "Description", "zh": "[TODO_ZH]" },
+    "notes":          { "th": "หมายเหตุ",    "en": "Notes",    "zh": "[TODO_ZH]" },
+    "address":        { "th": "ที่อยู่",      "en": "Address",  "zh": "[TODO_ZH]" },
+    "phone":          { "th": "เบอร์โทรศัพท์", "en": "Phone",   "zh": "[TODO_ZH]" },
+    "email":          { "th": "อีเมล",       "en": "Email",    "zh": "[TODO_ZH]" },
+    "createdAt":      { "th": "วันที่สร้าง",  "en": "Created at", "zh": "[TODO_ZH]" },
+    "updatedAt":      { "th": "วันที่แก้ไขล่าสุด", "en": "Last updated", "zh": "[TODO_ZH]" },
+    "required":       { "th": "จำเป็น",      "en": "Required", "zh": "[TODO_ZH]" },
+    "optional":       { "th": "ไม่จำเป็น",   "en": "Optional", "zh": "[TODO_ZH]" }
+  },
+
+  "state": {
+    "loading":        { "th": "กำลังโหลด...",  "en": "Loading...",   "zh": "[TODO_ZH]" },
+    "saving":         { "th": "กำลังบันทึก...", "en": "Saving...",    "zh": "[TODO_ZH]" },
+    "empty":          { "th": "ไม่มีข้อมูล",   "en": "No data",      "zh": "[TODO_ZH]" },
+    "noResults":      { "th": "ไม่พบผลลัพธ์",  "en": "No results found", "zh": "[TODO_ZH]" },
+    "success":        { "th": "สำเร็จ",       "en": "Success",      "zh": "[TODO_ZH]" },
+    "error":          { "th": "เกิดข้อผิดพลาด", "en": "An error occurred", "zh": "[TODO_ZH]" },
+    "pending":        { "th": "รอดำเนินการ",  "en": "Pending",      "zh": "[TODO_ZH]" },
+    "processing":     { "th": "กำลังประมวลผล", "en": "Processing", "zh": "[TODO_ZH]" }
+  },
+
+  "pagination": {
+    "page":           { "th": "หน้า",         "en": "Page",         "zh": "[TODO_ZH]" },
+    "of":             { "th": "จาก",          "en": "of",           "zh": "[TODO_ZH]" },
+    "rowsPerPage":    { "th": "แถวต่อหน้า",   "en": "Rows per page", "zh": "[TODO_ZH]" },
+    "showing":        { "th": "แสดง {{from}}-{{to}} จาก {{total}}", "en": "Showing {{from}}-{{to}} of {{total}}", "zh": "[TODO_ZH]" }
+  },
+
+  "alert": {
+    "packagingLowStock": {
+      "th": "บรรจุภัณฑ์ใกล้หมด: {{name}} ({{remaining}}/{{threshold}})",
+      "en": "Low stock: {{name}} ({{remaining}}/{{threshold}})",
+      "zh": "[TODO_ZH]",
+      "$context": "Meeting #1 Δ7 — both Admin + Supplier subscribers receive this; coordinate with FORGE alert plugin"
+    },
+    "unsavedChanges": {
+      "th": "คุณมีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก",
+      "en": "You have unsaved changes",
+      "zh": "[TODO_ZH]"
+    },
+    "deleteConfirm": {
+      "th": "คุณแน่ใจหรือไม่ที่จะลบ {{name}}?",
+      "en": "Are you sure you want to delete {{name}}?",
+      "zh": "[TODO_ZH]"
+    }
+  },
+
+  "currency": {
+    "thb":            { "th": "฿",          "en": "฿",          "zh": "฿", "$context": "Currency symbol kept as ฿ across all locales; CNY uses ¥" },
+    "cny":            { "th": "¥",          "en": "¥",          "zh": "¥" },
+    "thbCode":        { "th": "บาท",         "en": "THB",        "zh": "[TODO_ZH]" },
+    "cnyCode":        { "th": "หยวน",        "en": "CNY",        "zh": "[TODO_ZH]" }
+  }
+}

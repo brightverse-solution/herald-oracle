@@ -1,0 +1,80 @@
+{
+  "$schema": "../_schema.md#namespace",
+  "$namespace": "errors",
+  "$description": "Validation, server, network, and domain-specific error messages. Pattern: errors.<domain>.<code>. Coordinate codes with FORGE B2 (zod-shared error schemas).",
+  "$ownership": "FORGE (codes) + HERALD (user-facing copy) + PRISM (form validation)",
+  "$plugin": "error-message-plugin",
+
+  "validation": {
+    "$comment": "Generic field validation — used everywhere",
+    "required":          { "th": "กรุณากรอกข้อมูล",  "en": "This field is required", "zh": "[TODO_ZH]" },
+    "email":             { "th": "รูปแบบอีเมลไม่ถูกต้อง", "en": "Invalid email format", "zh": "[TODO_ZH]" },
+    "phone":             { "th": "รูปแบบเบอร์โทรไม่ถูกต้อง", "en": "Invalid phone number", "zh": "[TODO_ZH]" },
+    "minLength":         { "th": "ต้องมีอย่างน้อย {{count}} ตัวอักษร", "en": "Must be at least {{count}} characters", "zh": "[TODO_ZH]" },
+    "maxLength":         { "th": "ต้องไม่เกิน {{count}} ตัวอักษร", "en": "Must be at most {{count}} characters", "zh": "[TODO_ZH]" },
+    "minValue":          { "th": "ต้องมีค่ามากกว่าหรือเท่ากับ {{min}}", "en": "Must be at least {{min}}", "zh": "[TODO_ZH]" },
+    "maxValue":          { "th": "ต้องมีค่าน้อยกว่าหรือเท่ากับ {{max}}", "en": "Must be at most {{max}}", "zh": "[TODO_ZH]" },
+    "passwordMatch":     { "th": "รหัสผ่านไม่ตรงกัน", "en": "Passwords do not match", "zh": "[TODO_ZH]" },
+    "taxId":             { "th": "เลขผู้เสียภาษีต้องเป็นตัวเลข 13 หลัก", "en": "Tax ID must be 13 digits", "zh": "[TODO_ZH]" },
+    "fileSize":          { "th": "ขนาดไฟล์ต้องไม่เกิน {{max}}", "en": "File size must be at most {{max}}", "zh": "[TODO_ZH]" },
+    "fileType":          { "th": "รองรับเฉพาะไฟล์ {{types}}", "en": "Only {{types}} files supported", "zh": "[TODO_ZH]" }
+  },
+
+  "auth": {
+    "$comment": "Auth.js / WARD B3 — unified across signup, login, 2FA",
+    "invalidCredentials": { "th": "อีเมลหรือรหัสผ่านไม่ถูกต้อง", "en": "Invalid email or password", "zh": "[TODO_ZH]" },
+    "accountLocked":     { "th": "บัญชีถูกล็อกชั่วคราว — กรุณาลองใหม่ใน {{minutes}} นาที", "en": "Account temporarily locked — try again in {{minutes}} minutes", "zh": "[TODO_ZH]" },
+    "emailNotVerified":  { "th": "กรุณายืนยันอีเมลก่อนเข้าสู่ระบบ", "en": "Please verify your email before logging in", "zh": "[TODO_ZH]" },
+    "b2bPending":        { "th": "บัญชี B2B ของคุณรอการอนุมัติจากทีมงาน", "en": "Your B2B account is awaiting approval", "zh": "[TODO_ZH]" },
+    "b2bRejected":       { "th": "คำขอสมัครสมาชิก B2B ของคุณถูกปฏิเสธ", "en": "Your B2B application was rejected", "zh": "[TODO_ZH]" },
+    "twoFactorInvalid":  { "th": "รหัส 2FA ไม่ถูกต้อง", "en": "Invalid 2FA code", "zh": "[TODO_ZH]" },
+    "sessionExpired":    { "th": "เซสชันหมดอายุ — กรุณาเข้าสู่ระบบใหม่", "en": "Session expired — please log in again", "zh": "[TODO_ZH]" },
+    "permissionDenied":  { "th": "คุณไม่มีสิทธิ์เข้าถึงส่วนนี้", "en": "You don't have permission to access this", "zh": "[TODO_ZH]" }
+  },
+
+  "payment": {
+    "$comment": "Payment / wallet errors",
+    "insufficientWallet":{ "th": "ยอด Wallet ไม่พอ — กรุณาเติมเงินก่อนชำระ", "en": "Insufficient wallet balance — please top up first", "zh": "[TODO_ZH]" },
+    "fxUnavailable":     { "th": "อัตราแลกเปลี่ยนไม่พร้อมใช้งานชั่วคราว — แสดงราคาเป็นบาทเท่านั้น", "en": "FX rate temporarily unavailable — showing THB only", "zh": "[TODO_ZH]" },
+    "bankApiTimeout":    { "th": "ระบบธนาคารตอบสนองช้า — โปรดรอสักครู่และตรวจสอบยอดอีกครั้ง", "en": "Bank system slow to respond — please wait and check balance again", "zh": "[TODO_ZH]" },
+    "phaseAlreadyPaid":  { "th": "งวดนี้ชำระเงินแล้ว", "en": "This phase has already been paid", "zh": "[TODO_ZH]" },
+    "phaseOutOfOrder":   { "th": "ต้องชำระงวดก่อนหน้าก่อน", "en": "Previous phase must be paid first", "zh": "[TODO_ZH]" }
+  },
+
+  "order": {
+    "outOfStock":        { "th": "สินค้าหมดสต็อก",   "en": "Out of stock",   "zh": "[TODO_ZH]" },
+    "minOrderNotMet":    { "th": "จำนวนสั่งซื้อต่ำกว่าขั้นต่ำ ({{min}})", "en": "Minimum order quantity not met ({{min}})", "zh": "[TODO_ZH]" },
+    "quotationExpired":  { "th": "ใบเสนอราคาหมดอายุแล้ว", "en": "Quotation has expired", "zh": "[TODO_ZH]" },
+    "supplierCapacityExceeded": { "th": "ความจุของล้งเต็ม — กรุณาเลือกล้งอื่นหรือนัดวันใหม่", "en": "Supplier capacity full — choose another supplier or reschedule", "zh": "[TODO_ZH]" }
+  },
+
+  "barcode": {
+    "$context": "Meeting #1 Δ6 — Barcode FK to Order required",
+    "selectOrderFirst":  { "th": "ต้องเลือก Order ก่อน Generate Barcode", "en": "Order must be selected before generating barcode", "zh": "[TODO_ZH]" }
+  },
+
+  "promotion": {
+    "$context": "Meeting #1 Δ1",
+    "unitMismatch":      { "th": "หน่วยสินค้าไม่ตรงกับโปรโมชัน — กรุณาเลือกใหม่", "en": "Product unit doesn't match promotion — please re-select", "zh": "[TODO_ZH]" }
+  },
+
+  "packaging": {
+    "$context": "Meeting #1 Δ7",
+    "lowStock":          { "th": "สต็อกบรรจุภัณฑ์ใกล้หมด: {{name}}", "en": "Low packaging stock: {{name}}", "zh": "[TODO_ZH]" },
+    "outOfStock":        { "th": "บรรจุภัณฑ์หมดสต็อก: {{name}}", "en": "Out of packaging stock: {{name}}", "zh": "[TODO_ZH]" },
+    "withdrawExceedsStock": { "th": "จำนวนเบิกเกินสต็อกที่มี", "en": "Withdrawal exceeds available stock", "zh": "[TODO_ZH]" }
+  },
+
+  "qc": {
+    "damageRateInvalid": { "th": "อัตราความเสียหายต้องอยู่ระหว่าง 0-100%", "en": "Damage rate must be 0-100%", "zh": "[TODO_ZH]" },
+    "photoRequired":     { "th": "กรุณาแนบภาพถ่ายอย่างน้อย 1 ภาพ", "en": "Please upload at least one photo", "zh": "[TODO_ZH]" }
+  },
+
+  "system": {
+    "network":           { "th": "การเชื่อมต่อขัดข้อง — กรุณาลองใหม่", "en": "Connection error — please try again", "zh": "[TODO_ZH]" },
+    "serverError":       { "th": "เกิดข้อผิดพลาดในระบบ — ทีมงานได้รับแจ้งแล้ว", "en": "Server error — our team has been notified", "zh": "[TODO_ZH]" },
+    "rateLimited":       { "th": "คุณส่งคำขอบ่อยเกินไป — กรุณารอสักครู่", "en": "Too many requests — please wait", "zh": "[TODO_ZH]" },
+    "maintenance":       { "th": "ระบบอยู่ระหว่างปรับปรุง — กลับมาให้บริการ {{eta}}", "en": "System maintenance — back at {{eta}}", "zh": "[TODO_ZH]" },
+    "notFound":          { "th": "ไม่พบหน้าที่คุณเรียกใช้", "en": "Page not found", "zh": "[TODO_ZH]" }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "../_schema.md#namespace",
+  "$namespace": "qc",
+  "$description": "QC / Logistics portal — Create Claim, Claim Detail, Inspection Record, Certificate generation. China-based team users.",
+  "$ownership": "PRISM (UI) + HERALD (copy) + WARD (audit context)",
+  "$plugin": "qc-portal-plugin",
+  "$ucs": ["UC-Q01","UC-Q02","UC-Q03","UC-Q04","UC-Q05","UC-Q06","UC-Q07","UC-A09","UC-A10"],
+
+  "dashboard": {
+    "$page": "Q01 qc-dashboard",
+    "title":             { "th": "แดชบอร์ด QC",     "en": "QC Dashboard",   "zh": "[TODO_ZH]" },
+    "card": {
+      "pendingInspection": { "th": "รอตรวจรับ",     "en": "Pending inspection", "zh": "[TODO_ZH]" },
+      "openClaims":      { "th": "เคลมที่เปิดอยู่",  "en": "Open claims",    "zh": "[TODO_ZH]" },
+      "certIssued":      { "th": "ใบรับรองที่ออกแล้ว", "en": "Certificates issued", "zh": "[TODO_ZH]" }
+    }
+  },
+
+  "createClaim": {
+    "$page": "Q02 qc-create-claim — UC-Q06 step 1: select order + link container",
+    "title":             { "th": "สร้างเคลม",       "en": "Create Claim",   "zh": "[TODO_ZH]" },
+    "step1Title":        { "th": "ขั้นตอนที่ 1: เลือกออเดอร์", "en": "Step 1: Select order", "zh": "[TODO_ZH]" },
+    "step2Title":        { "th": "ขั้นตอนที่ 2: ผูกตู้บรรจุภัณฑ์", "en": "Step 2: Link packaging container", "zh": "[TODO_ZH]" },
+    "selectOrder":       { "th": "เลือกออเดอร์",     "en": "Select order",   "zh": "[TODO_ZH]" },
+    "selectContainer":   { "th": "เลือกตู้",          "en": "Select container", "zh": "[TODO_ZH]" }
+  },
+
+  "claimDetail": {
+    "$page": "Q03 qc-claim-detail",
+    "title":             { "th": "รายละเอียดเคลม",  "en": "Claim Detail",   "zh": "[TODO_ZH]" },
+    "inspectionForm": {
+      "$context": "UC-Q03/Q04 — record inspection result + damage assessment",
+      "title":           { "th": "บันทึกผลการตรวจรับ", "en": "Inspection record", "zh": "[TODO_ZH]" },
+      "inspector":       { "th": "ผู้ตรวจรับ",       "en": "Inspector",      "zh": "[TODO_ZH]" },
+      "inspectionDate":  { "th": "วันที่ตรวจรับ",    "en": "Inspection date", "zh": "[TODO_ZH]" },
+      "result":          { "th": "ผลตรวจ",          "en": "Result",         "zh": "[TODO_ZH]" },
+      "resultPass":      { "th": "ผ่าน",            "en": "Pass",           "zh": "[TODO_ZH]" },
+      "resultPartial":   { "th": "บางส่วน",         "en": "Partial",        "zh": "[TODO_ZH]" },
+      "resultFail":      { "th": "ไม่ผ่าน",          "en": "Fail",           "zh": "[TODO_ZH]" },
+      "damagedBoxes":    { "th": "กล่องที่ชำรุด",    "en": "Damaged boxes",  "zh": "[TODO_ZH]" },
+      "damageRate":      { "th": "อัตราความเสียหาย (%)", "en": "Damage rate (%)", "zh": "[TODO_ZH]" },
+      "damageRateAuto":  { "th": "คำนวณอัตโนมัติ",  "en": "Auto-calculated", "zh": "[TODO_ZH]" },
+      "causeOfDamage":   { "th": "สาเหตุความเสียหาย", "en": "Cause of damage", "zh": "[TODO_ZH]" },
+      "causePhysical":   { "th": "ทางกายภาพ",     "en": "Physical",       "zh": "[TODO_ZH]" },
+      "causeDisease":    { "th": "โรคพืช",         "en": "Plant disease",  "zh": "[TODO_ZH]" },
+      "causeRot":        { "th": "เน่าเสีย",         "en": "Rot",            "zh": "[TODO_ZH]" },
+      "causeOther":      { "th": "อื่นๆ",           "en": "Other",          "zh": "[TODO_ZH]" },
+      "inspectorNotes":  { "th": "หมายเหตุของผู้ตรวจรับ", "en": "Inspector notes", "zh": "[TODO_ZH]" },
+      "uploadPhotos":    { "th": "อัปโหลดภาพถ่าย", "en": "Upload photos",  "zh": "[TODO_ZH]" },
+      "temperatureLog":  { "th": "บันทึกอุณหภูมิ",   "en": "Temperature log", "zh": "[TODO_ZH]" }
+    }
+  },
+
+  "certificate": {
+    "$page": "Q06 qc-inspection-certificate (UC-Q07)",
+    "title":             { "th": "ใบรับรองการตรวจสอบคุณภาพ", "en": "QC Certificate", "zh": "[TODO_ZH]" },
+    "issueButton":       { "th": "ออกใบรับรอง",   "en": "Issue certificate", "zh": "[TODO_ZH]" },
+    "certNo":            { "th": "เลขที่ใบรับรอง",  "en": "Certificate #",  "zh": "[TODO_ZH]" },
+    "issuedAt":          { "th": "วันที่ออก",        "en": "Issued at",      "zh": "[TODO_ZH]" },
+    "downloadPdf":       { "th": "ดาวน์โหลด PDF",  "en": "Download PDF",   "zh": "[TODO_ZH]" }
+  }
+}

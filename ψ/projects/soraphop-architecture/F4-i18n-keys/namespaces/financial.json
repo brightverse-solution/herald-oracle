@@ -1,0 +1,80 @@
+{
+  "$schema": "../_schema.md#namespace",
+  "$namespace": "financial",
+  "$description": "Phased payment, dual-currency display, FX, wallet, transaction status — all financial vocabulary in one place. Coordinate keys with FORGE B2 + LENS bank-API research.",
+  "$ownership": "FORGE (logic) + HERALD (copy) + WARD (audit)",
+  "$plugin": "financial-vocab-plugin",
+  "$ucs": ["UC-B05","UC-B06","UC-B12","UC-B13","UC-B14","UC-B16","UC-X01","UC-X02"],
+
+  "phase": {
+    "$comment": "Phased Payment 50/20/30 — kickoff §7.1",
+    "phase1":            { "th": "งวดที่ 1 (มัดจำ 50%)", "en": "Phase 1 (50% deposit)", "zh": "[TODO_ZH]" },
+    "phase1Short":       { "th": "งวด 1",          "en": "Phase 1",        "zh": "[TODO_ZH]" },
+    "phase2":            { "th": "งวดที่ 2 (ส่งออก 20%)", "en": "Phase 2 (20% on ship-out)", "zh": "[TODO_ZH]" },
+    "phase2Short":       { "th": "งวด 2",          "en": "Phase 2",        "zh": "[TODO_ZH]" },
+    "phase3":            { "th": "งวดที่ 3 (Final 30%)", "en": "Phase 3 (30% final)", "zh": "[TODO_ZH]" },
+    "phase3Short":       { "th": "งวด 3",          "en": "Phase 3",        "zh": "[TODO_ZH]" },
+    "deposit":           { "th": "มัดจำ",           "en": "Deposit",        "zh": "[TODO_ZH]" },
+    "shipping":          { "th": "ส่งออก",          "en": "Ship-out",       "zh": "[TODO_ZH]" },
+    "final":             { "th": "งวดสุดท้าย",      "en": "Final",          "zh": "[TODO_ZH]" }
+  },
+
+  "paymentStatus": {
+    "$comment": "All payment status values — UI shows badges; coordinate with FORGE enum",
+    "pending":           { "th": "รอชำระเงิน",      "en": "Pending payment", "zh": "[TODO_ZH]" },
+    "paid":              { "th": "ชำระเงินแล้ว",    "en": "Paid",           "zh": "[TODO_ZH]" },
+    "partial":           { "th": "ชำระบางส่วน",    "en": "Partial",        "zh": "[TODO_ZH]" },
+    "phase1Paid":        { "th": "งวด 1 ชำระแล้ว", "en": "Phase 1 paid",   "zh": "[TODO_ZH]" },
+    "phase2Paid":        { "th": "งวด 2 ชำระแล้ว", "en": "Phase 2 paid",   "zh": "[TODO_ZH]" },
+    "phase3Paid":        { "th": "งวด 3 ชำระแล้ว", "en": "Phase 3 paid",   "zh": "[TODO_ZH]" },
+    "overdue":           { "th": "ค้างชำระ",        "en": "Overdue",        "zh": "[TODO_ZH]" },
+    "verifying":         { "th": "กำลังตรวจสอบ",   "en": "Verifying",      "zh": "[TODO_ZH]" },
+    "rejected":          { "th": "ปฏิเสธ",          "en": "Rejected",       "zh": "[TODO_ZH]" },
+    "refunded":          { "th": "คืนเงินแล้ว",     "en": "Refunded",       "zh": "[TODO_ZH]" }
+  },
+
+  "method": {
+    "$comment": "Meeting #1 OI-02 payment methods — each = plugin per addendum §2 FORGE",
+    "$plugin": "PaymentMethodPlugin — concretes ship independently",
+    "bankTransfer":      { "th": "โอนผ่านธนาคาร", "en": "Bank Transfer",  "zh": "[TODO_ZH]" },
+    "promptPay":         { "th": "PromptPay",     "en": "PromptPay",      "zh": "PromptPay" },
+    "creditCard":        { "th": "บัตรเครดิต",      "en": "Credit Card",    "zh": "[TODO_ZH]" },
+    "alipay":            { "th": "Alipay",         "en": "Alipay",         "zh": "支付宝" },
+    "wechatPay":         { "th": "WeChat Pay",    "en": "WeChat Pay",     "zh": "微信支付" },
+    "wallet":            { "th": "E-Wallet",      "en": "E-Wallet",       "zh": "[TODO_ZH]" }
+  },
+
+  "fx": {
+    "$context": "Meeting #1 Δ3 — dual-currency display in checkout. Real-time FX rate (informational, not transactional).",
+    "$plugin": "FxRateAdapter — see addendum §2 FORGE",
+    "rateSource":        { "th": "อัตราอ้างอิงจาก {{provider}}", "en": "Rate sourced from {{provider}}", "zh": "[TODO_ZH]" },
+    "estimateLabel":     { "th": "ประมาณ",         "en": "Estimated",      "zh": "[TODO_ZH]" },
+    "lastUpdated":       { "th": "อัปเดตล่าสุด {{time}}", "en": "Last updated {{time}}", "zh": "[TODO_ZH]" },
+    "disclaimer": {
+      "th": "ราคาประมาณคำนวณจากค่าเงิน ณ ขณะนั้น — ราคาจริงที่ชำระคำนวณตอนทำธุรกรรม",
+      "en": "Estimated price uses real-time FX — actual amount confirmed at transaction time",
+      "zh": "[TODO_ZH]"
+    }
+  },
+
+  "wallet": {
+    "$context": "UC-B05/B06 + UC-X01 (Bank API auto-reconcile)",
+    "balance":           { "th": "ยอดคงเหลือ Wallet", "en": "Wallet balance", "zh": "[TODO_ZH]" },
+    "topUp":             { "th": "เติมเงิน",        "en": "Top up",         "zh": "[TODO_ZH]" },
+    "withdraw":          { "th": "ถอนเงิน",         "en": "Withdraw",       "zh": "[TODO_ZH]" },
+    "history":           { "th": "ประวัติการทำรายการ", "en": "Transaction history", "zh": "[TODO_ZH]" }
+  },
+
+  "claim": {
+    "$context": "UC-A10/A22 — claim deduction calculation",
+    "thresholdLabel":    { "th": "เกณฑ์ % ความเสียหาย", "en": "Damage threshold (%)", "zh": "[TODO_ZH]" },
+    "deductionFromPhase3": { "th": "หักจากงวดที่ 3", "en": "Deduction from Phase 3", "zh": "[TODO_ZH]" },
+    "appealAvailable":   { "th": "ล้งสามารถยื่นอุทธรณ์ได้", "en": "Supplier may appeal", "zh": "[TODO_ZH]" }
+  },
+
+  "boxValuation": {
+    "$context": "UC-A23 — box value per unit; UC-A11/A12 use this for reconcile + bill deduction",
+    "perUnitLabel":      { "th": "มูลค่ากล่องต่อชิ้น", "en": "Box value per unit", "zh": "[TODO_ZH]" },
+    "missingDeduction":  { "th": "หักค่ากล่องที่ขาดหาย", "en": "Missing-box deduction", "zh": "[TODO_ZH]" }
+  }
+}

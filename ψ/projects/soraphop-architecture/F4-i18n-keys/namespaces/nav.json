@@ -1,0 +1,86 @@
+{
+  "$schema": "../_schema.md#namespace",
+  "$namespace": "nav",
+  "$description": "Navigation labels (top bar, side menu, breadcrumbs, footer) per portal. One sub-namespace per actor.",
+  "$ownership": "PRISM (route groups) + HERALD (copy)",
+  "$plugin": "nav-shell-plugin",
+
+  "topbar": {
+    "language":        { "th": "ภาษา",            "en": "Language",       "zh": "[TODO_ZH]" },
+    "languageTh":      { "th": "ไทย",             "en": "ภาษาไทย",        "zh": "泰语" },
+    "languageEn":      { "th": "English",         "en": "English",        "zh": "英语" },
+    "languageZh":      { "th": "中文",            "en": "中文 (Chinese)", "zh": "中文" },
+    "notifications":   { "th": "การแจ้งเตือน",     "en": "Notifications",  "zh": "[TODO_ZH]" },
+    "profile":         { "th": "โปรไฟล์",          "en": "Profile",        "zh": "[TODO_ZH]" },
+    "settings":        { "th": "ตั้งค่า",          "en": "Settings",       "zh": "[TODO_ZH]" }
+  },
+
+  "customer": {
+    "$comment": "Customer portal main menu — UC-B01..B17, B2B+B2C share this shell, divergence inside flows",
+    "home":            { "th": "หน้าแรก",         "en": "Home",           "zh": "[TODO_ZH]" },
+    "catalog":         { "th": "แคตตาล็อกสินค้า", "en": "Catalog",         "zh": "[TODO_ZH]" },
+    "promotions":      { "th": "โปรโมชัน",        "en": "Promotions",     "zh": "[TODO_ZH]" },
+    "cart":            { "th": "ตะกร้าสินค้า",     "en": "Cart",           "zh": "[TODO_ZH]" },
+    "quotations":      { "th": "ใบเสนอราคา",      "en": "Quotations",     "zh": "[TODO_ZH]" },
+    "orders":          { "th": "ออเดอร์ของฉัน",   "en": "My orders",      "zh": "[TODO_ZH]" },
+    "wallet":          { "th": "กระเป๋าเงิน",       "en": "E-Wallet",      "zh": "[TODO_ZH]" },
+    "dashboard":       { "th": "แดชบอร์ด",        "en": "Dashboard",      "zh": "[TODO_ZH]" },
+    "profile":         { "th": "ข้อมูลส่วนตัว",     "en": "Profile",        "zh": "[TODO_ZH]" },
+    "addresses":       { "th": "ที่อยู่",           "en": "Addresses",      "zh": "[TODO_ZH]" },
+    "logout":          { "th": "ออกจากระบบ",     "en": "Log out",        "zh": "[TODO_ZH]" }
+  },
+
+  "admin": {
+    "$comment": "Admin / Finance back-office — Meeting #1 Δ: client framed Admin+Finance as one menu group; WARD reconciles Admin vs Super Admin actor split in RBAC matrix",
+    "dashboard":       { "th": "แดชบอร์ด",        "en": "Dashboard",      "zh": "[TODO_ZH]" },
+    "orderCase":       { "th": "Order Case",      "en": "Order Case",     "zh": "[TODO_ZH]" },
+    "orderDetail":     { "th": "รายละเอียดออเดอร์", "en": "Order Detail", "zh": "[TODO_ZH]" },
+    "claimMgmt":       { "th": "จัดการเคลม",       "en": "Claim Management", "zh": "[TODO_ZH]" },
+    "supplierBillMgmt": { "th": "จัดการบิลล้ง",    "en": "Supplier Bill Management", "zh": "[TODO_ZH]" },
+    "manageMaster":    { "th": "จัดการข้อมูลหลัก", "en": "Manage Master", "zh": "[TODO_ZH]" },
+    "manageSupplier":  { "th": "จัดการ Supplier",  "en": "Manage Supplier", "zh": "[TODO_ZH]" },
+    "manageProduct":   { "th": "จัดการสินค้า",      "en": "Manage Product",  "zh": "[TODO_ZH]" },
+    "managePayment":   { "th": "จัดการการชำระเงิน","en": "Manage Payment", "zh": "[TODO_ZH]" },
+    "managePromotion": { "th": "จัดการโปรโมชัน",   "en": "Manage Promotion", "zh": "[TODO_ZH]" },
+    "manageQuotation": { "th": "จัดการใบเสนอราคา","en": "Manage Quotation", "zh": "[TODO_ZH]" },
+    "b2bApprovals":    { "th": "อนุมัติ B2B",      "en": "B2B Approvals",  "zh": "[TODO_ZH]" },
+    "userManagement":  { "th": "จัดการผู้ใช้",      "en": "User Management","zh": "[TODO_ZH]" },
+    "auditLog":        { "th": "บันทึกการตรวจสอบ", "en": "Audit Log",      "zh": "[TODO_ZH]" },
+    "reports":         { "th": "รายงาน",          "en": "Reports",        "zh": "[TODO_ZH]" },
+    "profile":         { "th": "โปรไฟล์",          "en": "Profile",        "zh": "[TODO_ZH]" }
+  },
+
+  "supplier": {
+    "$comment": "Supplier (ล้ง) portal — UC-S01..S12 in Phase 2",
+    "dashboard":       { "th": "แดชบอร์ด",        "en": "Dashboard",      "zh": "[TODO_ZH]" },
+    "orderCase":       { "th": "Order Case",      "en": "Order Case",     "zh": "[TODO_ZH]" },
+    "generateBarcode": { "th": "สร้าง Barcode",    "en": "Generate Barcode", "zh": "[TODO_ZH]" },
+    "invoiceList":     { "th": "รายการบิล",       "en": "Invoice List",   "zh": "[TODO_ZH]" },
+    "packagingInv":    { "th": "คลังบรรจุภัณฑ์",   "en": "Packaging Inventory", "zh": "[TODO_ZH]" },
+    "products":        { "th": "สินค้าของฉัน",     "en": "My Products",    "zh": "[TODO_ZH]" },
+    "myQuotations":    { "th": "ใบเสนอราคาของฉัน","en": "My Quotations",  "zh": "[TODO_ZH]" },
+    "profile":         { "th": "โปรไฟล์ผู้จัดส่ง",  "en": "Supplier Profile", "zh": "[TODO_ZH]" }
+  },
+
+  "qc": {
+    "$comment": "QC / Logistics portal — UC-Q01..Q07 in Phase 2",
+    "dashboard":       { "th": "แดชบอร์ด",        "en": "Dashboard",      "zh": "[TODO_ZH]" },
+    "createClaim":     { "th": "สร้างเคลม",       "en": "Create Claim",   "zh": "[TODO_ZH]" },
+    "claimDetail":     { "th": "รายละเอียดเคลม",  "en": "Claim Detail",   "zh": "[TODO_ZH]" },
+    "inspectionRecord": { "th": "บันทึกการตรวจรับ","en": "Inspection Record", "zh": "[TODO_ZH]" },
+    "certificate":     { "th": "ใบรับรอง",         "en": "Certificate",    "zh": "[TODO_ZH]" },
+    "tracking":        { "th": "ติดตามขนส่ง",     "en": "Tracking",       "zh": "[TODO_ZH]" }
+  },
+
+  "breadcrumbs": {
+    "separator":       { "th": " / ",              "en": " / ",            "zh": " / " },
+    "back":            { "th": "ย้อนกลับ",         "en": "Back",           "zh": "[TODO_ZH]" }
+  },
+
+  "footer": {
+    "rights":          { "th": "© 2026 Soraphop Global. สงวนลิขสิทธิ์", "en": "© 2026 Soraphop Global. All rights reserved.", "zh": "[TODO_ZH]" },
+    "terms":           { "th": "ข้อตกลงการใช้งาน", "en": "Terms of Service", "zh": "[TODO_ZH]" },
+    "privacy":         { "th": "นโยบายความเป็นส่วนตัว", "en": "Privacy Policy", "zh": "[TODO_ZH]" },
+    "contact":         { "th": "ติดต่อเรา",         "en": "Contact us",     "zh": "[TODO_ZH]" }
+  }
+}

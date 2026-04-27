@@ -1,0 +1,216 @@
+{
+  "$schema": "../_schema.md#namespace",
+  "$namespace": "admin",
+  "$description": "Admin / Finance back-office — Order Case, Claim Mgmt, Supplier Bill Mgmt, Manage Master (sub: supplier/product/payment/promotion/quotation), Profile.",
+  "$ownership": "PRISM (UI) + HERALD (copy) + WARD (RBAC labels)",
+  "$plugin": "admin-portal-plugin",
+  "$ucs": ["UC-A01","UC-A02","UC-A03","UC-A04","UC-A05","UC-A06","UC-A07","UC-A08","UC-A09","UC-A10","UC-A11","UC-A12","UC-A13","UC-A14","UC-A15","UC-A16","UC-A17","UC-A18","UC-A19","UC-A20","UC-A21","UC-A22","UC-A23"],
+
+  "dashboard": {
+    "$page": "A01 admin-dashboard (UC-A19)",
+    "title":             { "th": "แดชบอร์ดผู้ดูแล",   "en": "Admin dashboard", "zh": "[TODO_ZH]" },
+    "kpi": {
+      "activeOrders":    { "th": "ออเดอร์ที่กำลังดำเนินการ", "en": "Active orders", "zh": "[TODO_ZH]" },
+      "supplierCapacity":{ "th": "ความจุล้งคงเหลือ", "en": "Supplier capacity", "zh": "[TODO_ZH]" },
+      "boxInventory":    { "th": "สต็อกกล่อง",      "en": "Box inventory",  "zh": "[TODO_ZH]" },
+      "pendingBills":    { "th": "บิลรอตรวจ",       "en": "Pending bills",  "zh": "[TODO_ZH]" },
+      "pendingApprovals":{ "th": "B2B รออนุมัติ",   "en": "Pending B2B approvals", "zh": "[TODO_ZH]" }
+    }
+  },
+
+  "b2bApproval": {
+    "$page": "UC-A01 — admin approves/rejects B2B signup",
+    "title":             { "th": "อนุมัติสมาชิก B2B","en": "B2B approvals",  "zh": "[TODO_ZH]" },
+    "table": {
+      "applicant":       { "th": "ผู้สมัคร",         "en": "Applicant",      "zh": "[TODO_ZH]" },
+      "company":         { "th": "บริษัท",          "en": "Company",        "zh": "[TODO_ZH]" },
+      "taxId":           { "th": "เลขผู้เสียภาษี",    "en": "Tax ID",         "zh": "[TODO_ZH]" },
+      "documents":       { "th": "เอกสาร",          "en": "Documents",      "zh": "[TODO_ZH]" },
+      "submittedAt":     { "th": "วันที่ส่ง",        "en": "Submitted",      "zh": "[TODO_ZH]" }
+    },
+    "ctaApprove":        { "th": "อนุมัติ",          "en": "Approve",        "zh": "[TODO_ZH]" },
+    "ctaReject":         { "th": "ปฏิเสธ",          "en": "Reject",         "zh": "[TODO_ZH]" },
+    "rejectReasonLabel": { "th": "เหตุผลที่ปฏิเสธ",   "en": "Rejection reason", "zh": "[TODO_ZH]" }
+  },
+
+  "orderCase": {
+    "$pages": "A02 admin-order-case + A03 admin-order-detail",
+    "title":             { "th": "Order Case",      "en": "Order Case",     "zh": "[TODO_ZH]" },
+    "subtitle":          { "th": "จัดการคำสั่งซื้อทั้งหมด — มอบหมายล้ง, ตรวจสอบสถานะ, ตามจ่ายเงิน", "en": "Manage all orders — assign suppliers, track status, follow up on payments", "zh": "[TODO_ZH]" },
+    "filter": {
+      "all":             { "th": "ทั้งหมด",         "en": "All",            "zh": "[TODO_ZH]" },
+      "awaitingDeposit": { "th": "รอมัดจำ",         "en": "Awaiting deposit", "zh": "[TODO_ZH]" },
+      "awaitingAssign":  { "th": "รอมอบหมาย",      "en": "Awaiting assignment", "zh": "[TODO_ZH]" },
+      "inProgress":      { "th": "กำลังดำเนินการ",   "en": "In progress",    "zh": "[TODO_ZH]" },
+      "shipped":         { "th": "ส่งออกแล้ว",      "en": "Shipped",        "zh": "[TODO_ZH]" },
+      "atDestination":   { "th": "ถึงปลายทาง",      "en": "At destination", "zh": "[TODO_ZH]" },
+      "completed":       { "th": "เสร็จสมบูรณ์",    "en": "Completed",      "zh": "[TODO_ZH]" },
+      "disputed":        { "th": "ข้อพิพาท",        "en": "Disputed",       "zh": "[TODO_ZH]" }
+    },
+    "assignSupplier": {
+      "$context": "UC-A06 — Admin assigns supplier + allocates boxes",
+      "ctaButton":       { "th": "มอบหมายล้ง",     "en": "Assign supplier", "zh": "[TODO_ZH]" },
+      "modalTitle":      { "th": "มอบหมายล้งให้กับออเดอร์ {{orderNo}}", "en": "Assign supplier to order {{orderNo}}", "zh": "[TODO_ZH]" },
+      "supplierLabel":   { "th": "เลือกล้ง",         "en": "Select supplier", "zh": "[TODO_ZH]" },
+      "boxAllocLabel":   { "th": "จัดสรรกล่อง",     "en": "Box allocation", "zh": "[TODO_ZH]" },
+      "capacityHint":    { "th": "ความจุปัจจุบัน {{used}}/{{total}} ตู้", "en": "Current capacity {{used}}/{{total}} containers", "zh": "[TODO_ZH]" }
+    },
+    "verifyPayment": {
+      "$context": "UC-A02 / A03 / A04 — Admin verifies each payment phase",
+      "phase1Title":     { "th": "ตรวจสอบการชำระเงินงวดที่ 1 (50%)", "en": "Verify Phase 1 payment (50%)", "zh": "[TODO_ZH]" },
+      "phase2Title":     { "th": "ตรวจสอบการชำระเงินงวดที่ 2 (20%)", "en": "Verify Phase 2 payment (20%)", "zh": "[TODO_ZH]" },
+      "phase3Title":     { "th": "ตรวจสอบการชำระเงินงวดที่ 3 (30%)", "en": "Verify Phase 3 payment (30%)", "zh": "[TODO_ZH]" },
+      "ctaVerify":       { "th": "ยืนยันการรับเงิน", "en": "Verify payment received", "zh": "[TODO_ZH]" },
+      "ctaNotifyBuyer":  { "th": "แจ้งเตือนผู้ซื้อให้ชำระงวดนี้", "en": "Notify buyer to pay this phase", "zh": "[TODO_ZH]" }
+    },
+    "authorizeShip": {
+      "$context": "UC-A08 — Admin authorizes ship-out after Phase 2 paid",
+      "ctaButton":       { "th": "อนุมัติการส่งออก", "en": "Authorize ship-out", "zh": "[TODO_ZH]" },
+      "checklist":       { "th": "ตรวจสอบก่อนอนุมัติ: บรรจุเสร็จ · เก็บเอกสารครบ · ชำระเงินงวด 2 แล้ว", "en": "Pre-ship checklist: packed · documents ready · Phase 2 paid", "zh": "[TODO_ZH]" }
+    }
+  },
+
+  "claimMgmt": {
+    "$pages": "Admin claim review (post UC-Q07)",
+    "title":             { "th": "จัดการเคลม",       "en": "Claim Management", "zh": "[TODO_ZH]" },
+    "table": {
+      "claimNo":         { "th": "เลขที่เคลม",       "en": "Claim #",        "zh": "[TODO_ZH]" },
+      "orderNo":         { "th": "ออเดอร์",         "en": "Order",          "zh": "[TODO_ZH]" },
+      "supplier":        { "th": "ล้ง",              "en": "Supplier",       "zh": "[TODO_ZH]" },
+      "damageRate":      { "th": "อัตราเสียหาย (%)", "en": "Damage rate (%)", "zh": "[TODO_ZH]" },
+      "deductionAmount": { "th": "หักจากบิลล้ง",    "en": "Deduction",      "zh": "[TODO_ZH]" }
+    },
+    "deductionRule": {
+      "$context": "UC-A22 — admin sets damage threshold; UC-A10/A12 apply",
+      "thresholdLabel":  { "th": "เกณฑ์ % ความเสียหายที่ยอมให้ไม่หัก", "en": "Damage % threshold (no deduction)", "zh": "[TODO_ZH]" },
+      "thresholdHint":   { "th": "ค่าเริ่มต้น 5% — เกินจากนี้คำนวณหักจากงวด 3 อัตโนมัติ", "en": "Default 5% — beyond this, deduct from Phase 3 automatically", "zh": "[TODO_ZH]" }
+    }
+  },
+
+  "supplierBill": {
+    "$pages": "A07 admin-invoices-billing — UC-A12, A14",
+    "title":             { "th": "จัดการบิลล้ง",     "en": "Supplier Bill Management", "zh": "[TODO_ZH]" },
+    "table": {
+      "billNo":          { "th": "เลขที่บิล",        "en": "Bill #",         "zh": "[TODO_ZH]" },
+      "supplier":        { "th": "ล้ง",              "en": "Supplier",       "zh": "[TODO_ZH]" },
+      "grossAmount":     { "th": "ยอดรวม",         "en": "Gross",          "zh": "[TODO_ZH]" },
+      "boxDeduction":    { "th": "หักค่ากล่อง",      "en": "Box deduction",  "zh": "[TODO_ZH]" },
+      "claimDeduction":  { "th": "หักค่าเคลม",       "en": "Claim deduction", "zh": "[TODO_ZH]" },
+      "netAmount":       { "th": "ยอดสุทธิ",        "en": "Net",            "zh": "[TODO_ZH]" }
+    },
+    "release": {
+      "$context": "UC-A14 — release supplier final payment",
+      "ctaButton":       { "th": "ปล่อยจ่ายบิลงวดสุดท้าย", "en": "Release final payment", "zh": "[TODO_ZH]" },
+      "confirmTitle":    { "th": "ยืนยันปล่อยจ่ายบิล {{billNo}}?", "en": "Release bill {{billNo}}?", "zh": "[TODO_ZH]" }
+    }
+  },
+
+  "manageMaster": {
+    "$pages": "A04 (supplier) + A05 (product) + A06 (payment) — Manage Master sub-menus",
+    "title":             { "th": "จัดการข้อมูลหลัก", "en": "Manage Master",  "zh": "[TODO_ZH]" },
+
+    "supplier": {
+      "$context": "Meeting #1 Δ7 — packaging dual-actor + min-threshold alert",
+      "title":           { "th": "Manage Supplier", "en": "Manage Supplier", "zh": "[TODO_ZH]" },
+      "subtitle":        { "th": "จัดการล้ง: ความจุ, จัดสรรกล่อง, เกณฑ์แจ้งเตือน, สถานะ", "en": "Manage suppliers: capacity, box allocation, alert thresholds, status", "zh": "[TODO_ZH]" },
+      "table": {
+        "supplierName":  { "th": "ชื่อล้ง",          "en": "Supplier",       "zh": "[TODO_ZH]" },
+        "location":      { "th": "ที่ตั้ง",           "en": "Location",       "zh": "[TODO_ZH]" },
+        "dailyCapacity": { "th": "ความจุประจำวัน (ตู้)", "en": "Daily capacity (containers)", "zh": "[TODO_ZH]" },
+        "currentLoad":   { "th": "งานปัจจุบัน",     "en": "Current load",   "zh": "[TODO_ZH]" },
+        "internalFlag":  { "th": "ล้งภายใน Soraphop", "en": "Soraphop internal supplier", "zh": "[TODO_ZH]", "$context": "Meeting #1 Δ10 — is_internal_soraphop flag" }
+      },
+      "packaging": {
+        "$context": "Meeting #1 Δ7 — Admin allocates from this menu",
+        "allocate":      { "th": "เบิก/จัดสรรกล่องบรรจุภัณฑ์", "en": "Allocate packaging", "zh": "[TODO_ZH]" },
+        "minThreshold":  { "th": "จำนวนขั้นต่ำสำหรับแจ้งเตือน", "en": "Min threshold for alert", "zh": "[TODO_ZH]" },
+        "alertSubscribers": { "th": "ผู้รับการแจ้งเตือน", "en": "Alert subscribers", "zh": "[TODO_ZH]" },
+        "history":       { "th": "ประวัติการเบิก",  "en": "Allocation history", "zh": "[TODO_ZH]" }
+      }
+    },
+
+    "product": {
+      "$context": "UC-A16 — manage catalog, dual-price B2B/B2C; Meeting #1 Δ10 — admin manages Soraphop products via same UI",
+      "title":           { "th": "Manage Product",  "en": "Manage Product", "zh": "[TODO_ZH]" },
+      "addProduct":      { "th": "เพิ่มสินค้าใหม่",   "en": "Add new product", "zh": "[TODO_ZH]" },
+      "form": {
+        "name":          { "th": "ชื่อสินค้า",       "en": "Product name",   "zh": "[TODO_ZH]" },
+        "category":      { "th": "หมวดหมู่",         "en": "Category",       "zh": "[TODO_ZH]" },
+        "grade":         { "th": "เกรด",            "en": "Grade",          "zh": "[TODO_ZH]" },
+        "size":          { "th": "ขนาด",            "en": "Size",           "zh": "[TODO_ZH]" },
+        "priceB2B":      { "th": "ราคา B2B (฿)",    "en": "B2B price (฿)",  "zh": "[TODO_ZH]" },
+        "priceB2C":      { "th": "ราคา B2C (฿)",    "en": "B2C price (฿)",  "zh": "[TODO_ZH]" },
+        "sku":           { "th": "รหัสสินค้า (SKU)", "en": "SKU",            "zh": "[TODO_ZH]" },
+        "specialty":     { "th": "ลักษณะพิเศษ",     "en": "Specialty",      "zh": "[TODO_ZH]" }
+      }
+    },
+
+    "payment": {
+      "$context": "UC-A17 system price + payment rules; Meeting #1 OI-02 multiple payment methods deferred",
+      "title":           { "th": "Manage Payment", "en": "Manage Payment", "zh": "[TODO_ZH]" },
+      "phasedRules":     { "th": "กฎการชำระเงินแบบแบ่งงวด (50/20/30)", "en": "Phased payment rules (50/20/30)", "zh": "[TODO_ZH]" },
+      "fxRate":          { "th": "อัตราแลกเปลี่ยนปัจจุบัน", "en": "Current FX rate", "zh": "[TODO_ZH]" },
+      "boxValuePerUnit": { "th": "มูลค่ากล่องต่อชิ้น", "en": "Box value per unit", "zh": "[TODO_ZH]", "$context": "UC-A23" }
+    },
+
+    "promotion": {
+      "$context": "Meeting #1 Δ1 — Admin manually picks product matching promotion unit",
+      "title":           { "th": "จัดการโปรโมชัน",   "en": "Manage Promotion", "zh": "[TODO_ZH]" },
+      "linkProduct": {
+        "title":         { "th": "ผูกสินค้าเข้าโปรโมชัน", "en": "Link product to promotion", "zh": "[TODO_ZH]" },
+        "ctaPick":       { "th": "เลือกสินค้า",     "en": "Pick product",   "zh": "[TODO_ZH]" },
+        "unitMismatchWarning": {
+          "th": "ระบบเลือกอัตโนมัติไม่ได้ — กรุณาเลือกสินค้าให้ตรงหน่วยกับโปรโมชัน",
+          "en": "System can't auto-match — please pick a product matching the promotion unit",
+          "zh": "[TODO_ZH]"
+        }
+      },
+      "form": {
+        "name":          { "th": "ชื่อโปรโมชัน",     "en": "Promotion name", "zh": "[TODO_ZH]" },
+        "period":        { "th": "ช่วงเวลา",         "en": "Period",         "zh": "[TODO_ZH]" },
+        "weight":        { "th": "น้ำหนัก",          "en": "Weight",         "zh": "[TODO_ZH]" },
+        "quantity":      { "th": "จำนวน",           "en": "Quantity",       "zh": "[TODO_ZH]" }
+      }
+    },
+
+    "quotation": {
+      "$context": "Meeting #1 Δ8 — quotation conditions configurable; OI-03 categories awaiting คุณกฤษณะ",
+      "title":           { "th": "จัดการใบเสนอราคา","en": "Manage Quotation", "zh": "[TODO_ZH]" },
+      "conditions": {
+        "title":         { "th": "จัดการหัวข้อเงื่อนไขใบเสนอราคา", "en": "Manage Quotation Condition Categories", "zh": "[TODO_ZH]" },
+        "addCategory":   { "th": "เพิ่มหัวข้อเงื่อนไข", "en": "Add condition category", "zh": "[TODO_ZH]" },
+        "placeholderTodoOpenItem3": {
+          "th": "[TODO OI-03] รอข้อมูลจากคุณกฤษณะ",
+          "en": "[TODO OI-03] Awaiting input from K. Krisana",
+          "zh": "[TODO_ZH]",
+          "$context": "Open Item OI-03 — กฤษณะ has not yet provided actual category names. Replace this placeholder once Bigeye gets answer."
+        }
+      },
+      "suspendButton":   { "th": "ระงับใบเสนอราคา", "en": "Suspend quotation", "zh": "[TODO_ZH]" },
+      "suspendReason":   { "th": "เหตุผลที่ระงับ",   "en": "Reason for suspension", "zh": "[TODO_ZH]" }
+    }
+  },
+
+  "boxReconcile": {
+    "$context": "UC-A11 — reconcile boxes (allocated vs actual)",
+    "title":             { "th": "ตรวจสอบกล่อง",   "en": "Box reconciliation", "zh": "[TODO_ZH]" },
+    "allocated":         { "th": "กล่องที่จัดสรร",   "en": "Allocated",      "zh": "[TODO_ZH]" },
+    "actualUsed":        { "th": "กล่องที่ใช้จริง",   "en": "Actual used",    "zh": "[TODO_ZH]" },
+    "missing":           { "th": "ขาดหาย",         "en": "Missing",        "zh": "[TODO_ZH]" },
+    "deductionAmount":   { "th": "หักจากบิลล้ง",    "en": "Deduction from supplier bill", "zh": "[TODO_ZH]" }
+  },
+
+  "userManagement": {
+    "$context": "UC-A20 — Super Admin only",
+    "title":             { "th": "จัดการผู้ใช้และสิทธิ์", "en": "User & Role Management", "zh": "[TODO_ZH]" },
+    "roleLabel": {
+      "$context": "Coordinate naming with WARD B3",
+      "superAdmin":      { "th": "Super Admin",    "en": "Super Admin",    "zh": "[TODO_ZH]" },
+      "admin":           { "th": "Admin",          "en": "Admin",          "zh": "[TODO_ZH]" },
+      "supplier":        { "th": "Supplier (ล้ง)", "en": "Supplier",       "zh": "[TODO_ZH]" },
+      "qcLogistics":     { "th": "QC / Logistics", "en": "QC / Logistics", "zh": "[TODO_ZH]" },
+      "buyerB2B":        { "th": "ผู้ซื้อ B2B",      "en": "Buyer B2B",      "zh": "[TODO_ZH]" },
+      "buyerB2C":        { "th": "ผู้ซื้อ B2C",      "en": "Buyer B2C",      "zh": "[TODO_ZH]" }
+    }
+  }
+}

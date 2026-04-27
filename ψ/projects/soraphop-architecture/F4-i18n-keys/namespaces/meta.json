@@ -1,0 +1,51 @@
+{
+  "$schema": "../_schema.md#namespace",
+  "$namespace": "meta",
+  "$description": "SEO, document titles, OG tags. One key per page slug. PRISM uses these in next/head metadata.",
+  "$ownership": "PRISM + HERALD",
+  "$plugin": "page-metadata-plugin",
+
+  "siteName":            { "th": "Soraphop Global",   "en": "Soraphop Global",   "zh": "[TODO_ZH]" },
+  "tagline":             { "th": "ผลไม้ไทยส่งตรงถึงผู้นำเข้าจีน", "en": "Thai fruit, direct to Chinese importers", "zh": "[TODO_ZH]" },
+
+  "title": {
+    "home":              { "th": "หน้าแรก",                "en": "Home",                  "zh": "[TODO_ZH]" },
+    "catalog":           { "th": "แคตตาล็อกสินค้า",        "en": "Product Catalog",       "zh": "[TODO_ZH]" },
+    "promotions":        { "th": "โปรโมชัน",               "en": "Promotions",            "zh": "[TODO_ZH]" },
+    "cart":              { "th": "ตะกร้าสินค้า",            "en": "Shopping Cart",         "zh": "[TODO_ZH]" },
+    "quotationDetail":   { "th": "รายละเอียดใบเสนอราคา",   "en": "Quotation Detail",      "zh": "[TODO_ZH]" },
+    "quotationList":     { "th": "ใบเสนอราคาของฉัน",       "en": "My Quotations",         "zh": "[TODO_ZH]" },
+    "buyerDashboard":    { "th": "แดชบอร์ดผู้ซื้อ",        "en": "Buyer Dashboard",       "zh": "[TODO_ZH]" },
+    "myOrders":          { "th": "ออเดอร์ของฉัน",          "en": "My Orders",             "zh": "[TODO_ZH]" },
+    "wallet":            { "th": "กระเป๋าเงิน E-Wallet",   "en": "E-Wallet",              "zh": "[TODO_ZH]" },
+    "signup":            { "th": "สมัครสมาชิก",            "en": "Sign Up",               "zh": "[TODO_ZH]" },
+    "login":             { "th": "เข้าสู่ระบบ",             "en": "Log In",                "zh": "[TODO_ZH]" },
+    "adminDashboard":    { "th": "แดชบอร์ดผู้ดูแล",        "en": "Admin Dashboard",       "zh": "[TODO_ZH]" },
+    "adminOrderCase":    { "th": "Order Case (Admin)",     "en": "Order Case (Admin)",    "zh": "[TODO_ZH]" },
+    "adminOrderDetail":  { "th": "รายละเอียดออเดอร์",      "en": "Order Detail",          "zh": "[TODO_ZH]" },
+    "adminClaimMgmt":    { "th": "จัดการเคลม",             "en": "Claim Management",      "zh": "[TODO_ZH]" },
+    "adminSupplierBill": { "th": "จัดการบิลล้ง",           "en": "Supplier Bill Management", "zh": "[TODO_ZH]" },
+    "adminManageSupplier": { "th": "Manage Supplier",     "en": "Manage Supplier",       "zh": "[TODO_ZH]" },
+    "adminManageProduct": { "th": "Manage Product",       "en": "Manage Product",        "zh": "[TODO_ZH]" },
+    "adminManagePayment": { "th": "Manage Payment",       "en": "Manage Payment",        "zh": "[TODO_ZH]" },
+    "adminManagePromotion": { "th": "Manage Promotion",   "en": "Manage Promotion",      "zh": "[TODO_ZH]" },
+    "adminManageQuotation": { "th": "Manage Quotation",   "en": "Manage Quotation",      "zh": "[TODO_ZH]" },
+    "adminB2bApprovals": { "th": "อนุมัติสมาชิก B2B",     "en": "B2B Approvals",         "zh": "[TODO_ZH]" },
+    "supplierDashboard": { "th": "แดชบอร์ดผู้จัดส่ง",      "en": "Supplier Dashboard",    "zh": "[TODO_ZH]" },
+    "supplierOrderCase": { "th": "Order Case (ล้ง)",      "en": "Order Case (Supplier)", "zh": "[TODO_ZH]" },
+    "supplierBarcode":   { "th": "สร้าง Barcode",          "en": "Generate Barcode",      "zh": "[TODO_ZH]" },
+    "supplierBills":     { "th": "รายการบิลของฉัน",       "en": "My Invoice List",       "zh": "[TODO_ZH]" },
+    "supplierPackaging": { "th": "คลังบรรจุภัณฑ์",        "en": "Packaging Inventory",   "zh": "[TODO_ZH]" },
+    "supplierProfile":   { "th": "โปรไฟล์ผู้จัดส่ง",       "en": "Supplier Profile",      "zh": "[TODO_ZH]" },
+    "qcDashboard":       { "th": "แดชบอร์ด QC",          "en": "QC Dashboard",          "zh": "[TODO_ZH]" },
+    "qcCreateClaim":     { "th": "สร้างเคลม",             "en": "Create Claim",          "zh": "[TODO_ZH]" },
+    "qcClaimDetail":     { "th": "รายละเอียดเคลม",        "en": "Claim Detail",          "zh": "[TODO_ZH]" },
+    "qcCertificate":     { "th": "ใบรับรอง QC",           "en": "QC Certificate",        "zh": "[TODO_ZH]" },
+    "notFound":          { "th": "ไม่พบหน้า",             "en": "Page Not Found",        "zh": "[TODO_ZH]" },
+    "error":             { "th": "เกิดข้อผิดพลาด",        "en": "Error",                  "zh": "[TODO_ZH]" }
+  },
+
+  "ogDescription": {
+    "default":           { "th": "Soraphop Global — ผู้ส่งออกทุเรียนและมะพร้าวจากไทยไปจีนผ่านมาตรฐาน GAP/GMP/HACCP", "en": "Soraphop Global — Thai durian and coconut exports to China, GAP/GMP/HACCP certified", "zh": "[TODO_ZH]" }
+  }
+}

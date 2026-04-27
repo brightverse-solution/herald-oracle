@@ -1,0 +1,899 @@
+{
+  "common": {
+    "action": {
+      "save": "บันทึก",
+      "cancel": "ยกเลิก",
+      "submit": "ส่ง",
+      "confirm": "ยืนยัน",
+      "delete": "ลบ",
+      "edit": "แก้ไข",
+      "view": "ดู",
+      "add": "เพิ่ม",
+      "create": "สร้าง",
+      "update": "อัปเดต",
+      "export": "ส่งออก",
+      "import": "นำเข้า",
+      "download": "ดาวน์โหลด",
+      "upload": "อัปโหลด",
+      "filter": "กรอง",
+      "search": "ค้นหา",
+      "reset": "รีเซ็ต",
+      "apply": "ใช้งาน",
+      "close": "ปิด",
+      "verify": "ตรวจสอบ",
+      "approve": "อนุมัติ",
+      "reject": "ปฏิเสธ",
+      "next": "ถัดไป",
+      "previous": "ก่อนหน้า",
+      "back": "ย้อนกลับ",
+      "continue": "ดำเนินการต่อ",
+      "selectAll": "เลือกทั้งหมด",
+      "clearAll": "ล้างทั้งหมด",
+      "refresh": "รีเฟรช",
+      "duplicate": "คัดลอก",
+      "print": "พิมพ์"
+    },
+    "label": {
+      "actions": "การดำเนินการ",
+      "status": "สถานะ",
+      "type": "ประเภท",
+      "category": "หมวดหมู่",
+      "date": "วันที่",
+      "time": "เวลา",
+      "amount": "จำนวนเงิน",
+      "quantity": "จำนวน",
+      "total": "ยอดรวม",
+      "subtotal": "ยอดย่อย",
+      "name": "ชื่อ",
+      "description": "รายละเอียด",
+      "notes": "หมายเหตุ",
+      "address": "ที่อยู่",
+      "phone": "เบอร์โทรศัพท์",
+      "email": "อีเมล",
+      "createdAt": "วันที่สร้าง",
+      "updatedAt": "วันที่แก้ไขล่าสุด",
+      "required": "จำเป็น",
+      "optional": "ไม่จำเป็น"
+    },
+    "state": {
+      "loading": "กำลังโหลด...",
+      "saving": "กำลังบันทึก...",
+      "empty": "ไม่มีข้อมูล",
+      "noResults": "ไม่พบผลลัพธ์",
+      "success": "สำเร็จ",
+      "error": "เกิดข้อผิดพลาด",
+      "pending": "รอดำเนินการ",
+      "processing": "กำลังประมวลผล"
+    },
+    "pagination": {
+      "page": "หน้า",
+      "of": "จาก",
+      "rowsPerPage": "แถวต่อหน้า",
+      "showing": "แสดง {{from}}-{{to}} จาก {{total}}"
+    },
+    "alert": {
+      "packagingLowStock": "บรรจุภัณฑ์ใกล้หมด: {{name}} ({{remaining}}/{{threshold}})",
+      "unsavedChanges": "คุณมีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก",
+      "deleteConfirm": "คุณแน่ใจหรือไม่ที่จะลบ {{name}}?"
+    },
+    "currency": {
+      "thb": "฿",
+      "cny": "¥",
+      "thbCode": "บาท",
+      "cnyCode": "หยวน"
+    }
+  },
+  "auth": {
+    "signup": {
+      "title": "สมัครสมาชิก",
+      "chooseType": "เลือกประเภทบัญชี",
+      "alreadyMember": "มีบัญชีอยู่แล้ว?",
+      "loginLink": "เข้าสู่ระบบ",
+      "b2c": {
+        "title": "สมัครสมาชิก B2C",
+        "subtitle": "สำหรับลูกค้าทั่วไป",
+        "ctaSubmit": "สร้างบัญชี"
+      },
+      "b2b": {
+        "title": "สมัครสมาชิก B2B",
+        "subtitle": "สำหรับลูกค้านิติบุคคล (ต้องผ่านการอนุมัติจากทีมงาน)",
+        "approvalNotice": "บัญชีจะใช้งานได้หลังทีมงานตรวจสอบเอกสาร — โดยทั่วไปภายใน 1-2 วันทำการ",
+        "companyName": {
+          "label": "ชื่อนิติบุคคล",
+          "placeholder": "เช่น บริษัท สรภพ โกลบอล จำกัด"
+        },
+        "taxId": {
+          "label": "เลขประจำตัวผู้เสียภาษี (13 หลัก)",
+          "placeholder": "0-0000-00000-00-0"
+        },
+        "documents": {
+          "label": "เอกสารยืนยัน",
+          "hint": "หนังสือรับรองบริษัท · ภพ.20 · บัตรประชาชนผู้มีอำนาจ"
+        },
+        "ctaSubmit": "ส่งคำขอสมัครสมาชิก"
+      },
+      "fields": {
+        "fullName": "ชื่อ-นามสกุล",
+        "email": "อีเมล",
+        "phone": "เบอร์โทรศัพท์",
+        "password": "รหัสผ่าน",
+        "passwordConfirm": "ยืนยันรหัสผ่าน",
+        "passwordHint": "อย่างน้อย 8 ตัวอักษร, มีตัวเลขและตัวอักษร",
+        "agreeTerms": "ฉันยอมรับ <link>ข้อตกลงการใช้งาน</link> และ <link>นโยบายความเป็นส่วนตัว</link>"
+      },
+      "verifyEmail": {
+        "title": "ยืนยันอีเมล",
+        "body": "เราได้ส่งลิงก์ยืนยันไปที่ {{email}} โปรดตรวจสอบและคลิกลิงก์เพื่อยืนยัน",
+        "resend": "ส่งอีเมลยืนยันอีกครั้ง",
+        "verifiedTitle": "ยืนยันอีเมลสำเร็จ"
+      }
+    },
+    "login": {
+      "title": "เข้าสู่ระบบ",
+      "subtitle": "ยินดีต้อนรับกลับสู่ Soraphop Global",
+      "fields": {
+        "emailOrPhone": "อีเมลหรือเบอร์โทรศัพท์",
+        "password": "รหัสผ่าน",
+        "rememberMe": "จดจำการเข้าสู่ระบบ"
+      },
+      "ctaSubmit": "เข้าสู่ระบบ",
+      "forgotPassword": "ลืมรหัสผ่าน?",
+      "noAccount": "ยังไม่มีบัญชี?",
+      "signupLink": "สมัครสมาชิก"
+    },
+    "logout": {
+      "label": "ออกจากระบบ",
+      "confirm": "ออกจากระบบ?"
+    },
+    "twoFactor": {
+      "title": "ยืนยันตัวตนสองชั้น (2FA)",
+      "setupTitle": "ตั้งค่า 2FA",
+      "scanQr": "สแกน QR ด้วยแอป Authenticator",
+      "enterCode": "กรอกรหัส 6 หลัก",
+      "recoveryCodes": "รหัสสำรองสำหรับกู้คืนบัญชี",
+      "recoveryHint": "เก็บรหัสนี้ไว้ในที่ปลอดภัย — ใช้กรณีโทรศัพท์หาย",
+      "verifyCta": "ยืนยัน"
+    },
+    "passwordReset": {
+      "title": "ตั้งรหัสผ่านใหม่",
+      "requestBody": "กรอกอีเมลของคุณ — เราจะส่งลิงก์สำหรับตั้งรหัสผ่านใหม่",
+      "ctaRequest": "ส่งลิงก์",
+      "newPasswordTitle": "ตั้งรหัสผ่านใหม่",
+      "ctaSet": "บันทึกรหัสผ่านใหม่"
+    },
+    "approval": {
+      "statusPending": "รอการอนุมัติ",
+      "statusApproved": "อนุมัติแล้ว",
+      "statusRejected": "ถูกปฏิเสธ",
+      "rejectedReason": "เหตุผล: {{reason}}"
+    }
+  },
+  "nav": {
+    "topbar": {
+      "language": "ภาษา",
+      "languageTh": "ไทย",
+      "languageEn": "English",
+      "languageZh": "中文",
+      "notifications": "การแจ้งเตือน",
+      "profile": "โปรไฟล์",
+      "settings": "ตั้งค่า"
+    },
+    "customer": {
+      "home": "หน้าแรก",
+      "catalog": "แคตตาล็อกสินค้า",
+      "promotions": "โปรโมชัน",
+      "cart": "ตะกร้าสินค้า",
+      "quotations": "ใบเสนอราคา",
+      "orders": "ออเดอร์ของฉัน",
+      "wallet": "กระเป๋าเงิน",
+      "dashboard": "แดชบอร์ด",
+      "profile": "ข้อมูลส่วนตัว",
+      "addresses": "ที่อยู่",
+      "logout": "ออกจากระบบ"
+    },
+    "admin": {
+      "dashboard": "แดชบอร์ด",
+      "orderCase": "Order Case",
+      "orderDetail": "รายละเอียดออเดอร์",
+      "claimMgmt": "จัดการเคลม",
+      "supplierBillMgmt": "จัดการบิลล้ง",
+      "manageMaster": "จัดการข้อมูลหลัก",
+      "manageSupplier": "จัดการ Supplier",
+      "manageProduct": "จัดการสินค้า",
+      "managePayment": "จัดการการชำระเงิน",
+      "managePromotion": "จัดการโปรโมชัน",
+      "manageQuotation": "จัดการใบเสนอราคา",
+      "b2bApprovals": "อนุมัติ B2B",
+      "userManagement": "จัดการผู้ใช้",
+      "auditLog": "บันทึกการตรวจสอบ",
+      "reports": "รายงาน",
+      "profile": "โปรไฟล์"
+    },
+    "supplier": {
+      "dashboard": "แดชบอร์ด",
+      "orderCase": "Order Case",
+      "generateBarcode": "สร้าง Barcode",
+      "invoiceList": "รายการบิล",
+      "packagingInv": "คลังบรรจุภัณฑ์",
+      "products": "สินค้าของฉัน",
+      "myQuotations": "ใบเสนอราคาของฉัน",
+      "profile": "โปรไฟล์ผู้จัดส่ง"
+    },
+    "qc": {
+      "dashboard": "แดชบอร์ด",
+      "createClaim": "สร้างเคลม",
+      "claimDetail": "รายละเอียดเคลม",
+      "inspectionRecord": "บันทึกการตรวจรับ",
+      "certificate": "ใบรับรอง",
+      "tracking": "ติดตามขนส่ง"
+    },
+    "breadcrumbs": {
+      "separator": " / ",
+      "back": "ย้อนกลับ"
+    },
+    "footer": {
+      "rights": "© 2026 Soraphop Global. สงวนลิขสิทธิ์",
+      "terms": "ข้อตกลงการใช้งาน",
+      "privacy": "นโยบายความเป็นส่วนตัว",
+      "contact": "ติดต่อเรา"
+    }
+  },
+  "customer": {
+    "homepage": {
+      "title": "หน้าแรก",
+      "hero": {
+        "headline": "ทุเรียน · มะพร้าว · ส่งตรงจากสวนถึงผู้นำเข้าจีน",
+        "subheadline": "ผ่านมาตรฐาน GAP, GMP, HACCP — ตรวจสอบย้อนกลับได้ทุกตู้",
+        "ctaCatalog": "ดูสินค้าทั้งหมด",
+        "ctaQuotation": "ขอใบเสนอราคา"
+      },
+      "section": {
+        "featured": "สินค้าแนะนำ",
+        "promotions": "โปรโมชันปัจจุบัน",
+        "process": "ขั้นตอนการสั่งซื้อ",
+        "strengths": "ทำไมเลือกเรา",
+        "certifications": "การรับรองมาตรฐาน"
+      }
+    },
+    "catalog": {
+      "title": "แคตตาล็อกสินค้า",
+      "filter": {
+        "title": "ตัวกรอง",
+        "category": "หมวดหมู่",
+        "grade": "เกรด",
+        "size": "ขนาด",
+        "origin": "แหล่งเพาะปลูก",
+        "certification": "การรับรอง",
+        "priceRange": "ช่วงราคา",
+        "clearAll": "ล้างตัวกรองทั้งหมด"
+      },
+      "category": {
+        "durian": "ทุเรียน",
+        "coconut": "มะพร้าว",
+        "giftSet": "ชุดของขวัญ",
+        "newArrival": "สินค้าใหม่"
+      },
+      "product": {
+        "addToCart": "เพิ่มลงตะกร้า",
+        "requestSample": "ขอตัวอย่างสินค้า",
+        "specialRequest": "เสนอสินค้าที่ต้องการ",
+        "priceB2C": "ราคาขายปลีก",
+        "priceB2B": "ราคาขายส่ง",
+        "minOrder": "จำนวนสั่งซื้อขั้นต่ำ",
+        "perBox": "ต่อกล่อง",
+        "perKg": "ต่อกิโลกรัม",
+        "perContainer": "ต่อตู้",
+        "outOfStock": "สินค้าหมด"
+      },
+      "empty": "ไม่พบสินค้าตรงตามตัวกรอง"
+    },
+    "promotions": {
+      "title": "โปรโมชัน",
+      "subtitle": "ดีลพิเศษและส่วนลดสำหรับลูกค้าทุกระดับ",
+      "badge": {
+        "newCustomer": "ลูกค้าใหม่",
+        "bulkDiscount": "ส่วนลดยกตู้",
+        "freeShipping": "ส่งฟรี",
+        "monthlyDeal": "ดีลเดือนนี้"
+      },
+      "validUntil": "มีผลถึง {{date}}",
+      "viewProducts": "ดูสินค้าในโปรโมชัน"
+    },
+    "cart": {
+      "title": "ตะกร้าสินค้า",
+      "empty": "ตะกร้าของคุณว่างอยู่",
+      "emptyCta": "ไปดูสินค้า",
+      "itemCount": "{{count}} รายการ",
+      "actorType": {
+        "b2b": "ลูกค้านิติบุคคล",
+        "b2c": "ลูกค้าทั่วไป"
+      },
+      "transport": {
+        "title": "การขนส่ง",
+        "b2b": {
+          "modeLabel": "ประเภทขนส่ง",
+          "modeSea": "ทางเรือ",
+          "modeRoad": "ทางรถ",
+          "modeAir": "ทางเครื่องบิน",
+          "portLabel": "ท่าปลายทาง",
+          "portPlaceholder": "เช่น Shanghai, Guangzhou, Qingdao",
+          "incoterms": "INCOTERMS"
+        },
+        "b2c": {
+          "modeAuto": "ขนส่งทางรถ + ทางเครื่องบิน (ระบบจัดให้)"
+        }
+      },
+      "dualCurrency": {
+        "estimate": "(ประมาณ)",
+        "fxNote": "คำนวณจากค่าเงิน ณ ขณะนั้น — ราคาจริงคำนวณตอนชำระเงิน",
+        "rateAt": "อัตราแลกเปลี่ยน ณ {{time}}"
+      },
+      "summary": {
+        "title": "สรุปคำสั่งซื้อ",
+        "subtotal": "รวมราคาสินค้า",
+        "shipping": "ค่าขนส่ง",
+        "discount": "ส่วนลด",
+        "tax": "ภาษี",
+        "total": "ยอดรวม"
+      },
+      "quotation": {
+        "requestButton": "ขอใบเสนอราคา",
+        "infoB2c": "ทีมงานจะส่งใบเสนอราคาทางอีเมลภายใน 1-2 วันทำการ"
+      },
+      "checkout": {
+        "ctaProceed": "ดำเนินการชำระเงิน",
+        "depositNotice": "ชำระเงินงวดที่ 1 (มัดจำ 50%) เพื่อยืนยันคำสั่งซื้อ"
+      }
+    },
+    "quotation": {
+      "list": {
+        "title": "รายการใบเสนอราคา",
+        "empty": "คุณยังไม่มีใบเสนอราคา",
+        "filter": {
+          "all": "ทั้งหมด",
+          "draft": "ร่าง",
+          "pending": "รอยืนยัน",
+          "confirmed": "ยืนยันแล้ว",
+          "shipped": "จัดส่งแล้ว",
+          "completed": "เสร็จสมบูรณ์",
+          "cancelled": "ยกเลิก"
+        }
+      },
+      "detail": {
+        "title": "รายละเอียดใบเสนอราคา",
+        "qtNumber": "เลขที่ใบเสนอราคา",
+        "issuedAt": "ออกเมื่อ",
+        "expiresAt": "หมดอายุ",
+        "countdown": "ยืนยันภายใน {{time}}",
+        "expired": "ใบเสนอราคานี้หมดอายุแล้ว",
+        "ctaConfirm": "ยืนยันและชำระมัดจำ 50%",
+        "ctaReject": "ปฏิเสธใบเสนอราคา",
+        "termsTitle": "เงื่อนไขการชำระเงิน",
+        "phase1": "งวดที่ 1: มัดจำ 50%",
+        "phase2": "งวดที่ 2: 20% เมื่อปิดตู้ส่งออก",
+        "phase3": "งวดที่ 3: 30% หลัง QC ที่ปลายทาง"
+      }
+    },
+    "wallet": {
+      "title": "กระเป๋าเงิน E-Wallet",
+      "balance": "ยอดคงเหลือ",
+      "topUp": "เติมเงิน",
+      "withdraw": "ถอนเงิน",
+      "history": "ประวัติการทำรายการ",
+      "txnType": {
+        "deposit": "เติมเงิน",
+        "withdraw": "ถอน",
+        "payment": "ชำระค่าสินค้า",
+        "refund": "คืนเงิน"
+      },
+      "topUpInstructions": {
+        "title": "วิธีเติมเงิน",
+        "step1": "1. โอนเข้าบัญชีบริษัทตามรายละเอียดด้านล่าง",
+        "step2": "2. ระบบจะตรวจสอบและเครดิตเข้า Wallet อัตโนมัติภายใน 5-30 นาที",
+        "step3": "3. หากไม่ได้รับเครดิตภายใน 1 ชั่วโมง ติดต่อทีมงาน"
+      }
+    },
+    "dashboard": {
+      "title": "แดชบอร์ดของฉัน",
+      "greeting": "สวัสดี {{name}}",
+      "card": {
+        "walletBalance": "ยอด Wallet",
+        "activeOrders": "ออเดอร์ที่กำลังดำเนินการ",
+        "awaitingPayment": "รอชำระเงิน",
+        "shippedOrders": "จัดส่งแล้ว",
+        "completedOrders": "เสร็จสมบูรณ์",
+        "pendingQuotations": "ใบเสนอราคารอยืนยัน"
+      },
+      "financialVisibility": {
+        "title": "ภาพรวมการเงิน",
+        "totalSpend": "ยอดใช้จ่ายทั้งหมด",
+        "outstandingBalance": "ยอดค้างชำระ"
+      }
+    },
+    "orders": {
+      "title": "ออเดอร์ของฉัน",
+      "search": "ค้นหาตามเลขออเดอร์ / สินค้า",
+      "table": {
+        "orderNo": "เลขที่ออเดอร์",
+        "products": "สินค้า",
+        "totalAmount": "ยอดรวม",
+        "paymentStage": "งวดการชำระ",
+        "status": "สถานะ",
+        "createdAt": "วันที่สั่ง"
+      },
+      "tracking": {
+        "title": "ติดตามสถานะการขนส่ง",
+        "stepCreated": "สั่งซื้อ",
+        "stepDeposit": "ชำระมัดจำ",
+        "stepAssigned": "มอบหมายล้ง",
+        "stepPacking": "กำลังแพ็ค",
+        "stepShipped": "ส่งออก",
+        "stepInTransit": "ระหว่างขนส่ง",
+        "stepArrived": "ถึงปลายทาง",
+        "stepInspected": "ตรวจรับแล้ว",
+        "stepCompleted": "เสร็จสมบูรณ์"
+      }
+    },
+    "sample": {
+      "title": "ขอตัวอย่างสินค้า",
+      "intro": "บอกเราว่าคุณสนใจสินค้าใดบ้าง — ทีมงานจะติดต่อกลับภายใน 2 วันทำการ"
+    },
+    "specialRequest": {
+      "title": "เสนอสินค้าที่ต้องการ",
+      "intro": "ไม่พบสินค้าที่ต้องการในแคตตาล็อก? ส่งความต้องการมา ทีมงานจะติดต่อสรรหาสินค้าให้"
+    }
+  },
+  "admin": {
+    "dashboard": {
+      "title": "แดชบอร์ดผู้ดูแล",
+      "kpi": {
+        "activeOrders": "ออเดอร์ที่กำลังดำเนินการ",
+        "supplierCapacity": "ความจุล้งคงเหลือ",
+        "boxInventory": "สต็อกกล่อง",
+        "pendingBills": "บิลรอตรวจ",
+        "pendingApprovals": "B2B รออนุมัติ"
+      }
+    },
+    "b2bApproval": {
+      "title": "อนุมัติสมาชิก B2B",
+      "table": {
+        "applicant": "ผู้สมัคร",
+        "company": "บริษัท",
+        "taxId": "เลขผู้เสียภาษี",
+        "documents": "เอกสาร",
+        "submittedAt": "วันที่ส่ง"
+      },
+      "ctaApprove": "อนุมัติ",
+      "ctaReject": "ปฏิเสธ",
+      "rejectReasonLabel": "เหตุผลที่ปฏิเสธ"
+    },
+    "orderCase": {
+      "title": "Order Case",
+      "subtitle": "จัดการคำสั่งซื้อทั้งหมด — มอบหมายล้ง, ตรวจสอบสถานะ, ตามจ่ายเงิน",
+      "filter": {
+        "all": "ทั้งหมด",
+        "awaitingDeposit": "รอมัดจำ",
+        "awaitingAssign": "รอมอบหมาย",
+        "inProgress": "กำลังดำเนินการ",
+        "shipped": "ส่งออกแล้ว",
+        "atDestination": "ถึงปลายทาง",
+        "completed": "เสร็จสมบูรณ์",
+        "disputed": "ข้อพิพาท"
+      },
+      "assignSupplier": {
+        "ctaButton": "มอบหมายล้ง",
+        "modalTitle": "มอบหมายล้งให้กับออเดอร์ {{orderNo}}",
+        "supplierLabel": "เลือกล้ง",
+        "boxAllocLabel": "จัดสรรกล่อง",
+        "capacityHint": "ความจุปัจจุบัน {{used}}/{{total}} ตู้"
+      },
+      "verifyPayment": {
+        "phase1Title": "ตรวจสอบการชำระเงินงวดที่ 1 (50%)",
+        "phase2Title": "ตรวจสอบการชำระเงินงวดที่ 2 (20%)",
+        "phase3Title": "ตรวจสอบการชำระเงินงวดที่ 3 (30%)",
+        "ctaVerify": "ยืนยันการรับเงิน",
+        "ctaNotifyBuyer": "แจ้งเตือนผู้ซื้อให้ชำระงวดนี้"
+      },
+      "authorizeShip": {
+        "ctaButton": "อนุมัติการส่งออก",
+        "checklist": "ตรวจสอบก่อนอนุมัติ: บรรจุเสร็จ · เก็บเอกสารครบ · ชำระเงินงวด 2 แล้ว"
+      }
+    },
+    "claimMgmt": {
+      "title": "จัดการเคลม",
+      "table": {
+        "claimNo": "เลขที่เคลม",
+        "orderNo": "ออเดอร์",
+        "supplier": "ล้ง",
+        "damageRate": "อัตราเสียหาย (%)",
+        "deductionAmount": "หักจากบิลล้ง"
+      },
+      "deductionRule": {
+        "thresholdLabel": "เกณฑ์ % ความเสียหายที่ยอมให้ไม่หัก",
+        "thresholdHint": "ค่าเริ่มต้น 5% — เกินจากนี้คำนวณหักจากงวด 3 อัตโนมัติ"
+      }
+    },
+    "supplierBill": {
+      "title": "จัดการบิลล้ง",
+      "table": {
+        "billNo": "เลขที่บิล",
+        "supplier": "ล้ง",
+        "grossAmount": "ยอดรวม",
+        "boxDeduction": "หักค่ากล่อง",
+        "claimDeduction": "หักค่าเคลม",
+        "netAmount": "ยอดสุทธิ"
+      },
+      "release": {
+        "ctaButton": "ปล่อยจ่ายบิลงวดสุดท้าย",
+        "confirmTitle": "ยืนยันปล่อยจ่ายบิล {{billNo}}?"
+      }
+    },
+    "manageMaster": {
+      "title": "จัดการข้อมูลหลัก",
+      "supplier": {
+        "title": "Manage Supplier",
+        "subtitle": "จัดการล้ง: ความจุ, จัดสรรกล่อง, เกณฑ์แจ้งเตือน, สถานะ",
+        "table": {
+          "supplierName": "ชื่อล้ง",
+          "location": "ที่ตั้ง",
+          "dailyCapacity": "ความจุประจำวัน (ตู้)",
+          "currentLoad": "งานปัจจุบัน",
+          "internalFlag": "ล้งภายใน Soraphop"
+        },
+        "packaging": {
+          "allocate": "เบิก/จัดสรรกล่องบรรจุภัณฑ์",
+          "minThreshold": "จำนวนขั้นต่ำสำหรับแจ้งเตือน",
+          "alertSubscribers": "ผู้รับการแจ้งเตือน",
+          "history": "ประวัติการเบิก"
+        }
+      },
+      "product": {
+        "title": "Manage Product",
+        "addProduct": "เพิ่มสินค้าใหม่",
+        "form": {
+          "name": "ชื่อสินค้า",
+          "category": "หมวดหมู่",
+          "grade": "เกรด",
+          "size": "ขนาด",
+          "priceB2B": "ราคา B2B (฿)",
+          "priceB2C": "ราคา B2C (฿)",
+          "sku": "รหัสสินค้า (SKU)",
+          "specialty": "ลักษณะพิเศษ"
+        }
+      },
+      "payment": {
+        "title": "Manage Payment",
+        "phasedRules": "กฎการชำระเงินแบบแบ่งงวด (50/20/30)",
+        "fxRate": "อัตราแลกเปลี่ยนปัจจุบัน",
+        "boxValuePerUnit": "มูลค่ากล่องต่อชิ้น"
+      },
+      "promotion": {
+        "title": "จัดการโปรโมชัน",
+        "linkProduct": {
+          "title": "ผูกสินค้าเข้าโปรโมชัน",
+          "ctaPick": "เลือกสินค้า",
+          "unitMismatchWarning": "ระบบเลือกอัตโนมัติไม่ได้ — กรุณาเลือกสินค้าให้ตรงหน่วยกับโปรโมชัน"
+        },
+        "form": {
+          "name": "ชื่อโปรโมชัน",
+          "period": "ช่วงเวลา",
+          "weight": "น้ำหนัก",
+          "quantity": "จำนวน"
+        }
+      },
+      "quotation": {
+        "title": "จัดการใบเสนอราคา",
+        "conditions": {
+          "title": "จัดการหัวข้อเงื่อนไขใบเสนอราคา",
+          "addCategory": "เพิ่มหัวข้อเงื่อนไข",
+          "placeholderTodoOpenItem3": "[TODO OI-03] รอข้อมูลจากคุณกฤษณะ"
+        },
+        "suspendButton": "ระงับใบเสนอราคา",
+        "suspendReason": "เหตุผลที่ระงับ"
+      }
+    },
+    "boxReconcile": {
+      "title": "ตรวจสอบกล่อง",
+      "allocated": "กล่องที่จัดสรร",
+      "actualUsed": "กล่องที่ใช้จริง",
+      "missing": "ขาดหาย",
+      "deductionAmount": "หักจากบิลล้ง"
+    },
+    "userManagement": {
+      "title": "จัดการผู้ใช้และสิทธิ์",
+      "roleLabel": {
+        "superAdmin": "Super Admin",
+        "admin": "Admin",
+        "supplier": "Supplier (ล้ง)",
+        "qcLogistics": "QC / Logistics",
+        "buyerB2B": "ผู้ซื้อ B2B",
+        "buyerB2C": "ผู้ซื้อ B2C"
+      }
+    }
+  },
+  "supplier": {
+    "dashboard": {
+      "title": "แดชบอร์ดของฉัน",
+      "card": {
+        "assignedOrders": "ออเดอร์ที่ได้รับ",
+        "inProgress": "กำลังดำเนินการ",
+        "shipped": "ส่งออกแล้ว",
+        "pendingPayment": "รอรับเงิน"
+      }
+    },
+    "orderCase": {
+      "title": "Order Case",
+      "acceptTask": {
+        "ctaButton": "รับงาน",
+        "rejectButton": "ปฏิเสธงาน"
+      },
+      "submitDetails": {
+        "title": "ส่งข้อมูลการบรรจุ",
+        "containerNo": "หมายเลขตู้",
+        "containerNoPlaceholder": "เช่น MSKU-1234567",
+        "sealNo": "หมายเลขซีล",
+        "grossWeight": "น้ำหนักรวม (กก.)",
+        "productionDate": "วันผลิต",
+        "lotNo": "หมายเลข Lot",
+        "uploadDocs": "อัปโหลดเอกสาร",
+        "ctaSubmit": "ส่งและปิดตู้"
+      }
+    },
+    "generateBarcode": {
+      "title": "สร้าง Barcode",
+      "selectOrderFirst": "เลือก Order ก่อน Generate Barcode",
+      "qrTypeLabel": "ประเภท QR",
+      "qrTypePerItem": "ต่อชิ้น",
+      "qrTypePerBox": "ต่อกล่อง",
+      "ctaGenerate": "สร้าง QR",
+      "history": "ประวัติการสร้าง"
+    },
+    "packagingInventory": {
+      "title": "คลังบรรจุภัณฑ์",
+      "currentStock": "สต็อกปัจจุบัน",
+      "withdraw": "เบิกบรรจุภัณฑ์",
+      "withdrawHistory": "ประวัติการเบิก",
+      "lowStockAlert": "แจ้งเตือนใกล้หมด"
+    },
+    "invoiceList": {
+      "title": "รายการบิล",
+      "submitBill": "ส่งบิล",
+      "table": {
+        "billNo": "เลขที่บิล",
+        "orderNo": "ออเดอร์",
+        "submittedAt": "วันที่ส่ง",
+        "grossAmount": "ยอดรวม",
+        "deductions": "หักค่าใช้จ่าย",
+        "netAmount": "ยอดสุทธิ",
+        "status": "สถานะบิล"
+      },
+      "appeal": {
+        "ctaButton": "ยื่นอุทธรณ์"
+      }
+    },
+    "myProducts": {
+      "title": "สินค้าของฉัน",
+      "publishProduct": "เผยแพร่สินค้า",
+      "editLockNotice": "[OI-05] นโยบายระยะเวลาแก้ไขสินค้ายังรอข้อมูลเพิ่มเติมจากลูกค้า"
+    },
+    "myQuotations": {
+      "title": "ใบเสนอราคาของฉัน",
+      "overrideData": "ปรับข้อมูลเงื่อนไข",
+      "suspendedNotice": "ใบเสนอราคานี้ถูก Admin ระงับ — กรุณาติดต่อทีมงาน"
+    },
+    "profile": {
+      "title": "โปรไฟล์ผู้จัดส่ง",
+      "fields": {
+        "supplierName": "ชื่อล้ง",
+        "location": "ที่ตั้งสวน/ล้ง",
+        "dailyCapacity": "ความจุประจำวัน",
+        "cutOffTime": "เวลาปิดรับงาน",
+        "minLeadTime": "ระยะเวลาขั้นต่ำ"
+      }
+    }
+  },
+  "qc": {
+    "dashboard": {
+      "title": "แดชบอร์ด QC",
+      "card": {
+        "pendingInspection": "รอตรวจรับ",
+        "openClaims": "เคลมที่เปิดอยู่",
+        "certIssued": "ใบรับรองที่ออกแล้ว"
+      }
+    },
+    "createClaim": {
+      "title": "สร้างเคลม",
+      "step1Title": "ขั้นตอนที่ 1: เลือกออเดอร์",
+      "step2Title": "ขั้นตอนที่ 2: ผูกตู้บรรจุภัณฑ์",
+      "selectOrder": "เลือกออเดอร์",
+      "selectContainer": "เลือกตู้"
+    },
+    "claimDetail": {
+      "title": "รายละเอียดเคลม",
+      "inspectionForm": {
+        "title": "บันทึกผลการตรวจรับ",
+        "inspector": "ผู้ตรวจรับ",
+        "inspectionDate": "วันที่ตรวจรับ",
+        "result": "ผลตรวจ",
+        "resultPass": "ผ่าน",
+        "resultPartial": "บางส่วน",
+        "resultFail": "ไม่ผ่าน",
+        "damagedBoxes": "กล่องที่ชำรุด",
+        "damageRate": "อัตราความเสียหาย (%)",
+        "damageRateAuto": "คำนวณอัตโนมัติ",
+        "causeOfDamage": "สาเหตุความเสียหาย",
+        "causePhysical": "ทางกายภาพ",
+        "causeDisease": "โรคพืช",
+        "causeRot": "เน่าเสีย",
+        "causeOther": "อื่นๆ",
+        "inspectorNotes": "หมายเหตุของผู้ตรวจรับ",
+        "uploadPhotos": "อัปโหลดภาพถ่าย",
+        "temperatureLog": "บันทึกอุณหภูมิ"
+      }
+    },
+    "certificate": {
+      "title": "ใบรับรองการตรวจสอบคุณภาพ",
+      "issueButton": "ออกใบรับรอง",
+      "certNo": "เลขที่ใบรับรอง",
+      "issuedAt": "วันที่ออก",
+      "downloadPdf": "ดาวน์โหลด PDF"
+    }
+  },
+  "financial": {
+    "phase": {
+      "phase1": "งวดที่ 1 (มัดจำ 50%)",
+      "phase1Short": "งวด 1",
+      "phase2": "งวดที่ 2 (ส่งออก 20%)",
+      "phase2Short": "งวด 2",
+      "phase3": "งวดที่ 3 (Final 30%)",
+      "phase3Short": "งวด 3",
+      "deposit": "มัดจำ",
+      "shipping": "ส่งออก",
+      "final": "งวดสุดท้าย"
+    },
+    "paymentStatus": {
+      "pending": "รอชำระเงิน",
+      "paid": "ชำระเงินแล้ว",
+      "partial": "ชำระบางส่วน",
+      "phase1Paid": "งวด 1 ชำระแล้ว",
+      "phase2Paid": "งวด 2 ชำระแล้ว",
+      "phase3Paid": "งวด 3 ชำระแล้ว",
+      "overdue": "ค้างชำระ",
+      "verifying": "กำลังตรวจสอบ",
+      "rejected": "ปฏิเสธ",
+      "refunded": "คืนเงินแล้ว"
+    },
+    "method": {
+      "bankTransfer": "โอนผ่านธนาคาร",
+      "promptPay": "PromptPay",
+      "creditCard": "บัตรเครดิต",
+      "alipay": "Alipay",
+      "wechatPay": "WeChat Pay",
+      "wallet": "E-Wallet"
+    },
+    "fx": {
+      "rateSource": "อัตราอ้างอิงจาก {{provider}}",
+      "estimateLabel": "ประมาณ",
+      "lastUpdated": "อัปเดตล่าสุด {{time}}",
+      "disclaimer": "ราคาประมาณคำนวณจากค่าเงิน ณ ขณะนั้น — ราคาจริงที่ชำระคำนวณตอนทำธุรกรรม"
+    },
+    "wallet": {
+      "balance": "ยอดคงเหลือ Wallet",
+      "topUp": "เติมเงิน",
+      "withdraw": "ถอนเงิน",
+      "history": "ประวัติการทำรายการ"
+    },
+    "claim": {
+      "thresholdLabel": "เกณฑ์ % ความเสียหาย",
+      "deductionFromPhase3": "หักจากงวดที่ 3",
+      "appealAvailable": "ล้งสามารถยื่นอุทธรณ์ได้"
+    },
+    "boxValuation": {
+      "perUnitLabel": "มูลค่ากล่องต่อชิ้น",
+      "missingDeduction": "หักค่ากล่องที่ขาดหาย"
+    }
+  },
+  "errors": {
+    "validation": {
+      "required": "กรุณากรอกข้อมูล",
+      "email": "รูปแบบอีเมลไม่ถูกต้อง",
+      "phone": "รูปแบบเบอร์โทรไม่ถูกต้อง",
+      "minLength": "ต้องมีอย่างน้อย {{count}} ตัวอักษร",
+      "maxLength": "ต้องไม่เกิน {{count}} ตัวอักษร",
+      "minValue": "ต้องมีค่ามากกว่าหรือเท่ากับ {{min}}",
+      "maxValue": "ต้องมีค่าน้อยกว่าหรือเท่ากับ {{max}}",
+      "passwordMatch": "รหัสผ่านไม่ตรงกัน",
+      "taxId": "เลขผู้เสียภาษีต้องเป็นตัวเลข 13 หลัก",
+      "fileSize": "ขนาดไฟล์ต้องไม่เกิน {{max}}",
+      "fileType": "รองรับเฉพาะไฟล์ {{types}}"
+    },
+    "auth": {
+      "invalidCredentials": "อีเมลหรือรหัสผ่านไม่ถูกต้อง",
+      "accountLocked": "บัญชีถูกล็อกชั่วคราว — กรุณาลองใหม่ใน {{minutes}} นาที",
+      "emailNotVerified": "กรุณายืนยันอีเมลก่อนเข้าสู่ระบบ",
+      "b2bPending": "บัญชี B2B ของคุณรอการอนุมัติจากทีมงาน",
+      "b2bRejected": "คำขอสมัครสมาชิก B2B ของคุณถูกปฏิเสธ",
+      "twoFactorInvalid": "รหัส 2FA ไม่ถูกต้อง",
+      "sessionExpired": "เซสชันหมดอายุ — กรุณาเข้าสู่ระบบใหม่",
+      "permissionDenied": "คุณไม่มีสิทธิ์เข้าถึงส่วนนี้"
+    },
+    "payment": {
+      "insufficientWallet": "ยอด Wallet ไม่พอ — กรุณาเติมเงินก่อนชำระ",
+      "fxUnavailable": "อัตราแลกเปลี่ยนไม่พร้อมใช้งานชั่วคราว — แสดงราคาเป็นบาทเท่านั้น",
+      "bankApiTimeout": "ระบบธนาคารตอบสนองช้า — โปรดรอสักครู่และตรวจสอบยอดอีกครั้ง",
+      "phaseAlreadyPaid": "งวดนี้ชำระเงินแล้ว",
+      "phaseOutOfOrder": "ต้องชำระงวดก่อนหน้าก่อน"
+    },
+    "order": {
+      "outOfStock": "สินค้าหมดสต็อก",
+      "minOrderNotMet": "จำนวนสั่งซื้อต่ำกว่าขั้นต่ำ ({{min}})",
+      "quotationExpired": "ใบเสนอราคาหมดอายุแล้ว",
+      "supplierCapacityExceeded": "ความจุของล้งเต็ม — กรุณาเลือกล้งอื่นหรือนัดวันใหม่"
+    },
+    "barcode": {
+      "selectOrderFirst": "ต้องเลือก Order ก่อน Generate Barcode"
+    },
+    "promotion": {
+      "unitMismatch": "หน่วยสินค้าไม่ตรงกับโปรโมชัน — กรุณาเลือกใหม่"
+    },
+    "packaging": {
+      "lowStock": "สต็อกบรรจุภัณฑ์ใกล้หมด: {{name}}",
+      "outOfStock": "บรรจุภัณฑ์หมดสต็อก: {{name}}",
+      "withdrawExceedsStock": "จำนวนเบิกเกินสต็อกที่มี"
+    },
+    "qc": {
+      "damageRateInvalid": "อัตราความเสียหายต้องอยู่ระหว่าง 0-100%",
+      "photoRequired": "กรุณาแนบภาพถ่ายอย่างน้อย 1 ภาพ"
+    },
+    "system": {
+      "network": "การเชื่อมต่อขัดข้อง — กรุณาลองใหม่",
+      "serverError": "เกิดข้อผิดพลาดในระบบ — ทีมงานได้รับแจ้งแล้ว",
+      "rateLimited": "คุณส่งคำขอบ่อยเกินไป — กรุณารอสักครู่",
+      "maintenance": "ระบบอยู่ระหว่างปรับปรุง — กลับมาให้บริการ {{eta}}",
+      "notFound": "ไม่พบหน้าที่คุณเรียกใช้"
+    }
+  },
+  "meta": {
+    "siteName": "Soraphop Global",
+    "tagline": "ผลไม้ไทยส่งตรงถึงผู้นำเข้าจีน",
+    "title": {
+      "home": "หน้าแรก",
+      "catalog": "แคตตาล็อกสินค้า",
+      "promotions": "โปรโมชัน",
+      "cart": "ตะกร้าสินค้า",
+      "quotationDetail": "รายละเอียดใบเสนอราคา",
+      "quotationList": "ใบเสนอราคาของฉัน",
+      "buyerDashboard": "แดชบอร์ดผู้ซื้อ",
+      "myOrders": "ออเดอร์ของฉัน",
+      "wallet": "กระเป๋าเงิน E-Wallet",
+      "signup": "สมัครสมาชิก",
+      "login": "เข้าสู่ระบบ",
+      "adminDashboard": "แดชบอร์ดผู้ดูแล",
+      "adminOrderCase": "Order Case (Admin)",
+      "adminOrderDetail": "รายละเอียดออเดอร์",
+      "adminClaimMgmt": "จัดการเคลม",
+      "adminSupplierBill": "จัดการบิลล้ง",
+      "adminManageSupplier": "Manage Supplier",
+      "adminManageProduct": "Manage Product",
+      "adminManagePayment": "Manage Payment",
+      "adminManagePromotion": "Manage Promotion",
+      "adminManageQuotation": "Manage Quotation",
+      "adminB2bApprovals": "อนุมัติสมาชิก B2B",
+      "supplierDashboard": "แดชบอร์ดผู้จัดส่ง",
+      "supplierOrderCase": "Order Case (ล้ง)",
+      "supplierBarcode": "สร้าง Barcode",
+      "supplierBills": "รายการบิลของฉัน",
+      "supplierPackaging": "คลังบรรจุภัณฑ์",
+      "supplierProfile": "โปรไฟล์ผู้จัดส่ง",
+      "qcDashboard": "แดชบอร์ด QC",
+      "qcCreateClaim": "สร้างเคลม",
+      "qcClaimDetail": "รายละเอียดเคลม",
+      "qcCertificate": "ใบรับรอง QC",
+      "notFound": "ไม่พบหน้า",
+      "error": "เกิดข้อผิดพลาด"
+    },
+    "ogDescription": {
+      "default": "Soraphop Global — ผู้ส่งออกทุเรียนและมะพร้าวจากไทยไปจีนผ่านมาตรฐาน GAP/GMP/HACCP"
+    }
+  }
+}
